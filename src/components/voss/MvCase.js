@@ -41,6 +41,10 @@ import {
   defaultReviews,
 } from './siteData';
 import { getProjectBySlug } from '@/data/caseStudiesData';
+import MvFreshArtClubCase from './MvFreshArtClubCase';
+import MvNeuroKaizenCase from './MvNeuroKaizenCase';
+import MvEasyRideCase from './MvEasyRideCase';
+import MvMorrowAiCase from './MvMorrowAiCase';
 
 const CS_FILM = '#0E0D0C';
 const CS_EDGE = '#F2923A';
@@ -175,6 +179,44 @@ export default function MvCase(props = {}) {
 
   // Determine active project row
   const activeSlug = String(slug || '').trim();
+  if (
+    activeSlug === 'fresh-art-club' ||
+    activeSlug === 'artwork-e-commerce-platform' ||
+    activeSlug === 'fresh-art-canvas' ||
+    activeSlug === 'fresh-art-review' ||
+    activeSlug.includes('fresh-art') ||
+    activeSlug.includes('artwork-e-commerce')
+  ) {
+    return <MvFreshArtClubCase {...props} slug={activeSlug} />;
+  }
+
+  if (
+    activeSlug === 'neuro-kaizen' ||
+    activeSlug === 'neurokaizen' ||
+    activeSlug === 'cognitive-performance-saas-platform' ||
+    activeSlug.includes('neuro-kaizen') ||
+    activeSlug.includes('neurokaizen')
+  ) {
+    return <MvNeuroKaizenCase {...props} slug={activeSlug} />;
+  }
+
+  if (
+    activeSlug === 'easyride' ||
+    activeSlug === 'easy-ride' ||
+    activeSlug === 'urban-mobility-app' ||
+    activeSlug.includes('easyride') ||
+    activeSlug.includes('easy-ride')
+  ) {
+    return <MvEasyRideCase {...props} slug={activeSlug} />;
+  }
+
+  if (
+    activeSlug === 'morrow-ai' ||
+    activeSlug === 'morrow' ||
+    activeSlug.includes('morrow')
+  ) {
+    return <MvMorrowAiCase {...props} slug={activeSlug} />;
+  }
   const study = getProjectBySlug(activeSlug);
 
   const foundIdx = activeSlug

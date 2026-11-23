@@ -17,10 +17,10 @@ export default function CaseDetailPage() {
   return (
     <main style={{ minHeight: '100vh', background: '#141210', color: '#F1ECE4' }}>
       <MvPageTrans />
-      <MvHeader />
+      <MvHeader links="Home:/, Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
       <MvCase slug={slug} />
       <MvCta />
-      <MvFooter />
+      <MvFooter pages="Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
     </main>
   );
 }

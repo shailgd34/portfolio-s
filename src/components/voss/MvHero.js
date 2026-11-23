@@ -99,7 +99,7 @@ export default function MvHero(props = {}) {
 
     lightLabel = 'Light',
     showNav = false,
-    navLinks = 'Work:/work, About:/about, Resume:/resume, Contact:/contact',
+    navLinks = 'Case Studies:/work, About:/about, Resume:/resume, Contact:/contact',
     navCta = 'Hire me',
     bpHint = 'auto',
   } = props;

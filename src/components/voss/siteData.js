@@ -193,31 +193,17 @@ export const logoProjects = (logosData || []).map((logo, idx) => {
 export const allProjects = baseProjects;
 
 // Top projects specified for Homepage display in priority order:
+// Homepage only keeps: fresh art club, stockmate, nzl app, coachmax, seductive seeker, morrow ai, ijart, neurokaizen, easy ride
 const TOP_SLUGS = [
-  'morrow-ai',
-  'shivom-builders',
-  'travialia',
-  'easyride',
-  'bar-nightlife-discovery-app',
-  'bar-trekk-app',
-  'artwork-e-commerce-platform',
   'fresh-art-club',
-  'fine-art-investment-curation-platform',
-  'ij-art-bank',
-  'lifestyle-dating-discovery-platform',
-  'seductive-seeker',
-  'on-demand-delivery-errand-runner-app',
-  'runner',
-  'reverse-bidding-services-marketplace',
+  'stockmate-ecommerce-stock',
   'nzl-app',
-  'photo-sharing-licensing-mobile-app',
-  'ipixit-photo-sharing-app',
-  'jainism-temple-platform',
-  'siddhachalam-web-app',
-  'civic-community-engagement-platform',
-  'active-communities',
-  'luxury-sensory-creative-experience',
-  '7sens',
+  'coach-max',
+  'seductive-seeker',
+  'morrow-ai',
+  'ij-art-bank',
+  'neuro-kaizen',
+  'easyride',
 ];
 
 export const topHomeProjects = (() => {
@@ -228,14 +214,15 @@ export const topHomeProjects = (() => {
       (p) =>
         p.slug === slug ||
         slugify(p.f1) === slug ||
-        p.slug.startsWith(slug.slice(0, 8))
+        p.slug.startsWith(slug.slice(0, 8)) ||
+        slugify(p.f1).startsWith(slug.slice(0, 8))
     );
     if (found && !seen.has(found.slug)) {
       seen.add(found.slug);
       list.push({ ...found, n1: String(list.length + 1) });
     }
   });
-  return list.length >= 8 ? list.slice(0, 10) : allProjects.slice(0, 10);
+  return list;
 })();
 
 // Default to allProjects across the entire portfolio

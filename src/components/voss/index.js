@@ -35,6 +35,10 @@ export { default as MvPageTrans } from './MvPageTrans';
 export { default as MvStartHere } from './MvStartHere';
 export { default as MvLogoReel } from './MvLogoReel';
 export { default as MvGraphicsIndex } from './MvGraphicsIndex';
+export { default as MvFreshArtClubCase } from './MvFreshArtClubCase';
+export { default as MvNeuroKaizenCase } from './MvNeuroKaizenCase';
+export { default as MvEasyRideCase } from './MvEasyRideCase';
+export { default as MvMorrowAiCase } from './MvMorrowAiCase';
 
 export * from './scaffold';
 export * from './siteData';

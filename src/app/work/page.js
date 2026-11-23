@@ -14,7 +14,7 @@ export default function WorkPage() {
   return (
     <main style={{ minHeight: '100vh', background: '#141210', color: '#F1ECE4' }}>
       <MvPageTrans />
-      <MvHeader links="Home:/, Work:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
+      <MvHeader links="Home:/, Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
       <MvWorkIndex />
 
       {/* Direct cross-link to Graphic Elements (Posters & Logos) */}
@@ -80,7 +80,7 @@ export default function WorkPage() {
       </section>
 
       <MvCta />
-      <MvFooter pages="Work:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
+      <MvFooter pages="Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
     </main>
   );
 }

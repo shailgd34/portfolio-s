@@ -58,6 +58,41 @@ export const curatedCaseStudies = {
       { label: 'Interactive Screens', value: '100%' }
     ]
   },
+  'easyride': {
+    title: 'EasyRide',
+    client: 'EasyRide Urban Transit & Logistics',
+    slug: 'easyride',
+    tagline: 'Frictionless Urban Mobility, 1-Tap Booking & Driver Telemetry Ecosystem',
+    category: 'Mobile Application & Product Design',
+    filterCategory: 'MOBILE APP',
+    type: 'Complete Dual-Ecosystem Product Design & Interactive Mobile Prototype',
+    role: 'Lead Product Designer',
+    timeline: '10 Weeks (Mobile UX, Dual Design System & Interactive Prototyping)',
+    year: '2024 — 2025',
+    team: 'Lead Product Designer (Me), Mobile Lead Engineer, Maps Telemetry Specialist',
+    image: '/easyride.png',
+    toolsList: ['Figma', 'FigJam', 'iOS & Android HIG', 'Google Maps API', 'Interactive Prototyping', 'Swift Design Tokens'],
+    secondaryImages: [
+      {
+        url: '/easyride.png',
+        title: 'EasyRide Dual Mobile Ecosystem',
+        caption: 'High-contrast mobile interface with one-handed bottom sheet ergonomics, live route telemetry, and driver dispatch HUD.'
+      }
+    ],
+    link: 'https://www.figma.com/proto/1TFs4DZwCpK711jsltQydt/EASYRIDE-%E2%80%94-COMPLETE-PRODUCT-DESIGN?page-id=0%3A1&node-id=2010-7505&viewport=-13%2C72%2C0.12&t=wug9sgDhKa1j41sD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2010%3A7505&show-proto-sidebar=1',
+    figmaLink: 'https://www.figma.com/proto/1TFs4DZwCpK711jsltQydt/EASYRIDE-%E2%80%94-COMPLETE-PRODUCT-DESIGN?page-id=0%3A1&node-id=2010-7505&viewport=-13%2C72%2C0.12&t=wug9sgDhKa1j41sD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2010%3A7505&show-proto-sidebar=1',
+    liveLink: 'https://www.figma.com/proto/1TFs4DZwCpK711jsltQydt/EASYRIDE-%E2%80%94-COMPLETE-PRODUCT-DESIGN?page-id=0%3A1&node-id=2010-7505&viewport=-13%2C72%2C0.12&t=wug9sgDhKa1j41sD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=2010%3A7505&show-proto-sidebar=1',
+    badge: 'URBAN MOBILITY MOBILE APP',
+    overview: 'A high-contrast urban mobility and ride-hailing mobile application connecting commuters with fleet drivers through 48 polished screens, 2.8-second 1-tap booking, and real-time vehicle route telemetry.',
+    challenge: 'Overcoming surge pricing checkout drop-offs and poor one-handed usability during walking commutes, while minimizing in-cab visual distraction for drivers.',
+    solution: 'Designed an ergonomic bottom-sheet architecture keeping all key actions within the natural thumb zone, upfront price guarantees, and a high-contrast 15-second glanceable driver dispatch queue.',
+    metrics: [
+      { label: 'Mobile Screens', value: '48' },
+      { label: 'Booking Speed', value: '2.8s' },
+      { label: 'Dispatch Accuracy', value: '99.4%' },
+      { label: 'User Satisfaction', value: '4.9★' }
+    ]
+  },
   'shivom-builders': {
     title: 'Shivom Builders',
     client: 'Shivom Group Real Estate Developers',
@@ -1253,7 +1288,7 @@ export const curatedCaseStudies = {
     timeline: '2+ Years (2023 — Present, Ongoing Evolution)',
     year: '2023 — Present (Active Platform)',
     team: 'Lead Product Designer & Fullstack Architect (Me), Core Backend Engineers, Curatorial Board',
-    image: '/portfolio/fresh art club/mainone.png',
+    image: '/portfolio/fresh art club/herobanner.png',
     toolsList: ['Figma', 'FigJam', 'Adobe Illustrator', 'Adobe Photoshop', 'Hotjar', 'Miro', 'React', 'Node.js'],
     link: 'https://freshartclub.com/',
     figmaLink: 'https://www.figma.com/proto/wJ9rztO00EHFXWbOJrTDJE/Fresh-Art-Club-Design?node-id=2241-8905',
@@ -2121,6 +2156,10 @@ export function getProjectBySlug(slug) {
     'milo-luxury-residence': 'milo-luxury-residence',
     'cognitive-performance-saas-platform': 'neuro-kaizen',
     'neuro-kaizen': 'neuro-kaizen',
+    'neurokaizen': 'neuro-kaizen',
+    'easyride': 'easyride',
+    'easy-ride': 'easyride',
+    'urban-mobility-app': 'easyride',
     'trading-financial-analytics-platform': 'tuga-trades',
     'tuga-trades': 'tuga-trades',
     'global-logistics-freight-platform': 'gmkc-logistics-website',

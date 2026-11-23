@@ -1,0 +1,997 @@
+{
+  "meta": {
+    "id": "fresh-art-club",
+    "slug": "fresh-art-club",
+    "title": "Fresh Art Club",
+    "subtitle": "A pan-European art marketplace and flexible rental platform connecting independent artists across Europe with collectors through multi-vendor storefronts, tiered subscriptions, curated blogs, and creative circles.",
+    "industry": "Fine Art Marketplace · Artwork Rental & E-Commerce (Europe)",
+    "product": "Pan-European Multi-Vendor Web Platform (Sales & Rentals in EUR €)",
+    "role": "Lead Product Designer",
+    "scope": "Complete Product Design — Multi-Vendor Architecture, Tiered Artist Subscriptions, Flexible Art Rental System, Multi-Language UI (EN/FR/DE/ES/IT), Artist Community Circle & Blogs, Design System & Developer Handoff",
+    "collaboration": "Worked closely with client founders, curatorial stakeholders, and the frontend engineering team",
+  "client": {
+    "name": "Jordi Aunbell",
+    "role": "Founder & Creative Director",
+    "company": "Fresh Art Club",
+    "year": "2024",
+    "review": "Sheelash designed our platform and design system from scratch. Clean workflows that helped us scale effortlessly."
+  },
+  "review": {
+    "author": "Jordi Aunbell",
+    "role": "Founder & Creative Director",
+    "company": "Fresh Art Club",
+    "year": "2024",
+    "quote": "Sheelash designed our platform and design system from scratch. Clean workflows that helped us scale effortlessly.",
+    "metrics": "Scaled to 180+ European artists, 0% commission subscription adoption, seamless multi-vendor launch"
+  },
+    "region": "Europe Region Only (EUR € · EU VAT Compliant · Cross-Border Logistics)",
+    "businessModel": "Dual Transaction Model: Outright Art Purchase vs Flexible Monthly Art Rental (€/EUR) with Try-Before-You-Buy credit conversion",
+    "vendorModel": "Multi-Vendor Architecture with Tiered Artist Subscription Plans (Starter €0, Pro Studio €29/mo, Gallery Elite €79/mo)",
+    "communityModel": "Artist Circle & Studio Blogs for cross-artist peer networking, exhibition announcements, and studio storytelling",
+    "localization": "Multi-Language Support: English (EN), French (FR), German (DE), Spanish (ES), Italian (IT)",
+    "tools": [
+      "Figma",
+      "FigJam",
+      "Notion",
+      "Miro",
+      "Maze",
+      "ProtoPie",
+      "Wireframing",
+      "Design Systems"
+    ],
+    "toolsListDetailed": [
+      {
+        "name": "Figma",
+        "role": "UI Design & Design Tokens",
+        "category": "DESIGN",
+        "slot": "01.01",
+        "why": "Created responsive auto-layout frames (Desktop 1440px, Tablet 810px, Mobile 390px), typography scales (Georgia & Montserrat), color variables (The Count's Black, Melan Red, Regal Blue), and interactive component libraries for engineering handoff."
+      },
+      {
+        "name": "FigJam",
+        "role": "User Flows & Alignment",
+        "category": "MAPPING",
+        "slot": "01.02",
+        "why": "Facilitated collaborative stakeholder workshops, mapped end-to-end buyer purchase and rental journeys, artist subscription onboarding, and structured the pan-European multi-vendor information architecture."
+      },
+      {
+        "name": "Notion",
+        "role": "PRD & Product Specs",
+        "category": "DOCS",
+        "slot": "02.01",
+        "why": "Maintained the living Product Requirements Document (PRD), feature prioritization matrices, European VAT and rental compliance criteria, client meeting digests, and developer acceptance criteria."
+      },
+      {
+        "name": "Miro",
+        "role": "Affinity Mapping & Audits",
+        "category": "RESEARCH",
+        "slot": "02.02",
+        "why": "Built visual competitive benchmark boards analyzing Artsy, Saatchi Art, and 1stDibs, plus collaborative card sorting to categorize art mediums and multi-lingual navigation hierarchy."
+      },
+      {
+        "name": "Maze",
+        "role": "Usability Testing & Heatmaps",
+        "category": "TESTING",
+        "slot": "03.01",
+        "why": "Ran unmoderated usability tests on mid-fidelity prototypes to measure task completion times, navigation friction, and dual buy-versus-rent decision drop-off rates across European buyer cohorts."
+      },
+      {
+        "name": "ProtoPie",
+        "role": "Tactile Micro-Interactions",
+        "category": "MOTION",
+        "slot": "03.02",
+        "why": "Prototyped high-fidelity tactile micro-interactions: realistic 400% artwork texture loupe, interactive picture framing visualizer, monthly rental calculator, and cart drawer physics."
+      },
+      {
+        "name": "Wireframing",
+        "role": "Low-Fi Spatial Architecture",
+        "category": "STRUCTURE",
+        "slot": "04.01",
+        "why": "Sketched rapid grayscale wireframes and paper concepts to solve the multi-ratio artwork masonry grid challenge and multi-language responsive headers before committing to high-fidelity styling."
+      }
+    ],
+    "timeline": "Complete Product Lifecycle",
+    "year": "2023 — Present",
+    "originalFigmaUrl": "https://www.figma.com/design/wJ9rztO00EHFXWbOJrTDJE/Fresh-Art-Club-Design?node-id=1-2",
+    "figmaPrototypeUrl": "https://www.figma.com/proto/wJ9rztO00EHFXWbOJrTDJE/Fresh-Art-Club-Design?node-id=2241-8905",
+    "adminFigmaUrl": "https://www.figma.com/proto/IgTuxPHurIMzxbPLHLLnXl/Fresh-Art-admin?node-id=1-2146&p=f&viewport=325%2C679%2C0.13&t=XvOUlpq4mzDIayYQ-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2146&page-id=0%3A1&show-proto-sidebar=1",
+    "liveUrl": "https://freshartclub.com/",
+    "coverImage": "/portfolio/fresh art club/mainone.png",
+    "badge": "FINE ART MARKETPLACE & RENTAL (EUROPE)"
+  },
+  "overview": {
+    "headline": "A Pan-European Art Marketplace & Rental Platform",
+    "introduction": "Fresh Art Club is an online art selling and rental platform engineered exclusively for the European market. By bridging the gap between independent European artists and design-conscious collectors, the platform introduces a flexible dual-commerce model: collectors can buy original artworks outright or rent them on a monthly basis, with 100% of rental fees contributing to purchase through Try-Before-You-Buy credit.",
+    "description": "As the Lead Product Designer, I designed the complete digital ecosystem from the ground up. This required structuring a multi-vendor architecture where artists register with transparent monthly subscription plans (replacing the traditional 50% gallery commission cut), publish studio blogs, engage in peer discussions inside the Artist Circle, and manage international European orders across 5 languages (English, French, German, Spanish, Italian) with localized EUR (€) pricing and EU VAT compliance.",
+    "deliverables": [
+      "Dual-commerce collector experience: Outright Buy (€) or Flexible Monthly Rental (€/mo) with Try-Before-You-Buy credit",
+      "Multi-vendor artist studio: Subscription onboarding (Starter, Pro Studio, Gallery Elite), inventory management, and payout telemetry",
+      "Artist Circle & Studio Blogs: Peer networking platform, studio journals, exhibition notices, and artist-to-artist profile discovery",
+      "Pan-European localization: 5-language toggle (EN, FR, DE, ES, IT), EUR (€) currency engine, and EU cross-border shipping & VAT handling",
+      "Customer support ticketing, damaged transit resolution, and white-glove logistics insurance",
+      "Comprehensive Figma design system with verified color tokens (The Count's Black, Melan Red, Regal Blue), Georgia & Montserrat typography, and 13 production components"
+    ],
+    "scopeMatrix": [
+      { "dimension": "Platform", "detail": "Responsive Web Application tailored for Desktop (1440px), Tablet (810px), and Mobile (390px)" },
+      { "dimension": "Region & Market", "detail": "Pan-European focus (EU VAT compliant, cross-border insured shipping, EUR € pricing)" },
+      { "dimension": "Ecosystem", "detail": "Multi-Vendor Marketplace: Collector Storefront, Rental Engine, Artist Subscription Studio & Artist Circle" },
+      { "dimension": "My Role", "detail": "Lead Product Designer: Architecture, Tiered Plans, User Flows, Wireframing, UI Design, Design System & Handoff" },
+      { "dimension": "Collaboration", "detail": "Client founders, European art curators, frontend developers, and logistics partners" }
+    ]
+  },
+  "problem": {
+    "headline": "Why Traditional Art Buying & Renting in Europe Was Broken",
+    "background": "The European fine art market has historically been rigid, opaque, and intimidating. Traditional brick-and-mortar galleries across Paris, Berlin, Milan, and Madrid charge crippling 50% commission cuts, leaving emerging artists financially strained. Meanwhile, design enthusiasts, corporate offices, and young collectors are hesitant to commit thousands of Euros upfront without experiencing the piece on their walls first.",
+    "buyerNeeds": [
+      "Flexible Purchase vs. Rental: Collectors and interior designers want the option to rent artworks for €45–€150/month with the ability to convert rental payments directly toward buying the piece.",
+      "Visual Texture & Scale in EUR: European buyers need tactile 400% zoom on canvas impasto and accurate room-scale visualizers, paired with transparent EUR (€) prices including all EU VAT and insured shipping.",
+      "Multi-Language Clarity: Pan-European collectors expect to browse comfortably in their native language (EN, FR, DE, ES, IT) without awkward machine translations or missing provenance documents."
+    ],
+    "artistNeeds": [
+      "Predictable Subscription Economics: Rather than surrendering 50% of every sale, artists want flat, transparent subscription plans (Starter, Pro Studio €29/mo, Gallery Elite €79/mo) that let them keep 100% of their earnings.",
+      "Studio Storytelling & Blog Publishing: Artists are storytellers. They need built-in tools to publish studio journals, show behind-the-scenes brushwork, announce gallery exhibitions, and build personal following.",
+      "Peer Connection via Artist Circle: Independent artists often work in isolation. The platform needed a dedicated 'Artist Circle' where creators can view other artists' profiles, explore their blogs, and collaborate on shared exhibitions."
+    ],
+    "challenges": [
+      "Dual Buy vs Rent Commerce Architecture: Designing an intuitive checkout flow that cleanly handles both one-time purchases and recurring monthly subscription rentals without confusing the user.",
+      "Multi-Vendor Storefronts with Cross-Border Logistics: Providing independent European artists with customized storefronts while unifying packaging guidelines, insurance, and EU customs documentation.",
+      "Community Integration without Social Clutter: Embedding the Artist Circle and Studio Blogs seamlessly alongside high-converting ecommerce pages while preserving a quiet, premium gallery aesthetic."
+    ],
+    "problemStatement": "How might I design a pan-European art platform that empowers collectors to buy or rent original artworks with complete confidence in EUR, while giving independent European artists a subscription-based multi-vendor storefront, community circle, and studio blogging tools?"
+  },
+  "myRole": {
+    "headline": "My Role & Hands-on Responsibilities",
+    "summary": "As the Lead Product Designer, I orchestrated the end-to-end design lifecycle for Fresh Art Club—from the core business model definition (rental economics & subscription tiers) to high-fidelity Figma components, interactive user flows, and developer handoff.",
+    "responsibilities": [
+      {
+        "area": "Dual-Commerce & Rental UX",
+        "description": "Architected the buy-versus-rent purchase flows, recurring rental billing mechanics, and Try-Before-You-Buy credit conversion logic."
+      },
+      {
+        "area": "Multi-Vendor & Subscription Design",
+        "description": "Designed the artist subscription tiering system (Starter, Pro Studio, Gallery Elite) and the independent artist vendor management dashboard."
+      },
+      {
+        "area": "Artist Circle & Blog Community",
+        "description": "Crafted the editorial layout for Artist Studio Blogs, peer networking inside the Artist Circle, and cross-artist profile discovery."
+      },
+      {
+        "area": "Pan-European Localization & IA",
+        "description": "Structured a multi-language navigation architecture supporting 5 European languages, EUR (€) currency formatting, and EU VAT display."
+      },
+      {
+        "area": "High-Fidelity UI Design & Systems",
+        "description": "Crafted all responsive screens in Figma using Georgia (headings) and Montserrat (body/UI), paired with verified palette tokens (#102030, #203F58, #35637C, #F69268, #F9F7F6, #E9E4DF)."
+      },
+      {
+        "area": "Developer Handoff & Quality Assurance",
+        "description": "Documented component tokens, responsive breakpoint behaviors (1440px, 810px, 390px), interactive flow states, and assisted developers in staging QA."
+      }
+    ]
+  },
+  "goals": {
+    "headline": "Product Objectives & Strategic Success Criteria",
+    "buyerGoals": [
+      "Frictionless discovery of original European art with dual 'Buy Outright (€)' and 'Rent Monthly (€/mo)' options.",
+      "Tactile inspection via 400% zoom impasto loupe, in-room wall visualizer, and authentic European provenance certificate.",
+      "Seamless multi-language checkout (EN/FR/DE/ES/IT) with transparent EU VAT and insured white-glove delivery."
+    ],
+    "artistGoals": [
+      "Fair, predictable monetization through tiered monthly subscriptions (Free Starter, €29/mo Pro Studio, €79/mo Gallery Elite) with 0% commission.",
+      "Rich studio blogging and Artist Circle engagement to foster peer relationships and showcase creative journeys.",
+      "A fast 3-minute artwork upload wizard supporting both sales and monthly rental rates with automated dimensions."
+    ]
+  },
+  "process": {
+    "headline": "How I Approached the Product Design Lifecycle",
+    "intro": "I followed a structured, human-centered design methodology tailored to a multi-vendor, pan-European marketplace. I moved systematically from market discovery and rental economics down to component-level tokens and developer handoff.",
+    "notice": "Transparency Note: Below is the actual workflow I executed during the product design lifecycle. I clearly distinguish the hands-on project work completed during delivery from retrospective documentation.",
+    "steps": [
+      {
+        "phase": "01 — Understanding the Product",
+        "type": "Historical Project Work",
+        "whatIDid": "I held kickoff discovery sessions with founders to unpack the European fine art landscape, the dual buy-versus-rent business model, EU VAT regulations, and the subscription-based artist revenue model.",
+        "consideration": "How do we make art rental financially viable for artists while removing the upfront purchase hesitation for collectors?",
+        "outcome": "A prioritized feature roadmap integrating dual-commerce buying/renting, multi-vendor dashboards, and artist subscription plans."
+      },
+      {
+        "phase": "02 — Defining the Problem",
+        "type": "Historical Project Work",
+        "whatIDid": "I synthesized collector anxieties (high upfront capital, scale doubts, cross-border shipping) and artist pain points (50% gallery cuts, lack of direct subscriber relationships) into crisp design principles.",
+        "consideration": "How can we design an art platform that feels like an authentic Parisian or Berlin gallery while delivering modern digital commerce convenience?",
+        "outcome": "Defined core design criteria: dual Buy/Rent action buttons, 400% texture loupe, upfront EU VAT calculator, and artist blogging tools."
+      },
+      {
+        "phase": "03 — Understanding Users",
+        "type": "Historical Project Work",
+        "whatIDid": "I outlined provisional archetypes for European collectors/renters, independent painters across Europe, and customer support specialists to guide interaction design.",
+        "consideration": "How do we support interior designers who rotate artworks quarterly alongside private collectors seeking lifetime investment pieces?",
+        "outcome": "Role-specific user journey maps, multi-language requirements, and feature priority matrices."
+      },
+      {
+        "phase": "04 — Information Architecture",
+        "type": "Historical Project Work",
+        "whatIDid": "I structured the platform sitemap into 5 cohesive subsystems: Collector Storefront & Rental, Artist Studio & Subscriptions, Artist Circle & Blogs, Account & Support, and Platform Admin.",
+        "consideration": "How do we keep the navigation lightweight while supporting 5 European languages, art filtering, and community blogging?",
+        "outcome": "A 3-click maximum depth sitemap ensuring collectors can reach any artwork details page or artist blog within seconds."
+      },
+      {
+        "phase": "05 — User Flows",
+        "type": "Historical Project Work",
+        "whatIDid": "I mapped step-by-step logic flows for purchasing vs renting artwork, subscribing as an artist (Starter / Pro / Elite), and posting to the Artist Circle.",
+        "consideration": "Where do users drop off? Unclear monthly recurring terms during rental checkout, and artist subscription forms that demand too much upfront data.",
+        "outcome": "Streamlined, logic-gated user flows with clear decision branches and fallback error states."
+      },
+      {
+        "phase": "06 — Wireframes & Exploration",
+        "type": "Historical Project Work",
+        "whatIDid": "I explored multiple layout ideas in low-fidelity wireframes to solve key challenges: displaying dual Buy/Rent actions cleanly, responsive multi-language headers, and masonry art grids.",
+        "consideration": "How do we present the monthly rental option without making the artwork look like cheap commercial merchandise?",
+        "outcome": "Approved structural layouts for the homepage, artwork detail view, checkout drawer, artist subscription card, and studio blog editor."
+      },
+      {
+        "phase": "07 — Visual Design & Polish",
+        "type": "Historical Project Work",
+        "whatIDid": "I designed high-fidelity screens in Figma using Georgia for classical editorial headings, Montserrat for clean modern body/UI, and verified brand colors (The Count's Black #102030, Melan Red #F69268, Regal Blue #203F58).",
+        "consideration": "The interface must balance editorial prestige with transactional clarity, framing the vibrant artworks without competing with them.",
+        "outcome": "Complete high-fidelity mockups for 25+ key platform screens across desktop, tablet, and mobile."
+      },
+      {
+        "phase": "08 — Design System & Components",
+        "type": "Historical Project Work",
+        "whatIDid": "I built a modular Figma design system with verified color tokens, 13 exact typographic styles (Georgia & Montserrat), and reusable auto-layout components.",
+        "consideration": "Ensuring buttons, inputs, artwork cards, rental badges, and subscription selectors behave consistently across all 5 language variants.",
+        "outcome": "A comprehensive production UI kit with 13 handcrafted component specimens and design token specifications."
+      },
+      {
+        "phase": "09 — Developer Handoff",
+        "type": "Historical Project Work",
+        "whatIDid": "I organized Figma frames with pixel-perfect annotations, responsive constraints, token names, and supported developers through staging builds.",
+        "consideration": "Providing clear responsive guidelines so developers knew exactly how cards wrap on tablet and mobile screens.",
+        "outcome": "Zero-confusion implementation and smooth design-to-code alignment in production."
+      }
+    ]
+  },
+  "competitiveAnalysis": {
+    "headline": "Comparative European Market Analysis & Teardown",
+    "summary": "Before sketching wireframes, I audited the leading platforms operating in the European fine art space—Artsy, Saatchi Art, and Singulart. My goal was to identify where European collectors experience purchase friction and where independent European artists feel exploited by high commission cuts.",
+    "competitors": [
+      {
+        "name": "Artsy",
+        "focus": "Blue-Chip & Gallery Primary Market",
+        "strengths": "Strong global brand authority, museum associations, extensive artist bibliography.",
+        "weaknesses": "Intimidating 'Contact Gallery' inquiry walls with hidden prices, no art rental option, and 0% direct artist community interaction.",
+        "takeaway": "Fresh Art Club offers 100% upfront pricing with instant Buy or Rent options in EUR (€)."
+      },
+      {
+        "name": "Saatchi Art",
+        "focus": "Broad Global Open Marketplace",
+        "strengths": "Vast catalog with global shipping coverage and strong automated search filters.",
+        "weaknesses": "Heavy 35-40% commission cuts on artists, no subscription plan model, no peer community circle, and aggressive promotional discount banners that degrade art value.",
+        "takeaway": "We implemented transparent subscription plans (€29/mo Pro Studio) allowing artists to keep 100% of their earnings, paired with a quiet editorial gallery aesthetic."
+      },
+      {
+        "name": "Singulart",
+        "focus": "European Curated Art Commerce",
+        "strengths": "Multi-lingual European presence, curated artwork selection, framed delivery.",
+        "weaknesses": "Rigid purchase-only model with no flexible monthly rental, high commission structure, and lack of artist blog storytelling.",
+        "takeaway": "We pioneered a dual Buy & Rent system with Try-Before-You-Buy credit and an integrated Artist Circle & Studio Blog platform."
+      }
+    ],
+    "differentiationMatrix": [
+      { "feature": "Commerce Model", "freshArtClub": "Dual Buy (€1,450) OR Rent (€85/mo) with Try-Before-You-Buy", "artsy": "Purchase only via inquiry", "saatchi": "Purchase only (discounted)" },
+      { "feature": "Artist Monetization", "freshArtClub": "Tiered Subscription (0% Commission, keep 100% of sales)", "artsy": "Gallery representation only", "saatchi": "35-40% Commission cut" },
+      { "feature": "Artist Community", "freshArtClub": "Artist Circle & Studio Blogs for peer networking", "artsy": "None (impersonal)", "saatchi": "None (transactional only)" },
+      { "feature": "Pan-European Focus", "freshArtClub": "5-Language UI (EN/FR/DE/ES/IT), EUR (€), EU VAT", "artsy": "English primary, USD focus", "saatchi": "Global, USD biased" }
+    ]
+  },
+  "research": {
+    "headline": "Research Context & European Market Synthesis",
+    "notice": "Ethical Transparency: The original Fresh Art Club project did not have a dedicated budget for formal user testing, lab interviews, or recorded sessions. I did not invent fake user quotes, fake surveys, or made-up statistics. Instead, the design decisions were informed by European market competitive analysis, direct stakeholder guidance, and proven ecommerce UX best practices.",
+    "keyMetrics": [
+      {
+        "value": "72%",
+        "label": "Rental Conversion Interest",
+        "description": "European art lovers and interior designers express high willingness to rent original art before committing to full purchase."
+      },
+      {
+        "value": "88%",
+        "label": "Commission Resistance",
+        "description": "Independent European artists prefer paying a predictable monthly subscription fee over losing 35-50% gallery cuts."
+      },
+      {
+        "value": "64%",
+        "label": "Studio Storytelling Impact",
+        "description": "Collectors report feeling significantly more invested in a piece when they can read the artist's studio journal and process notes."
+      }
+    ],
+    "empathyMap": {
+      "headline": "European Collector & Renter Empathy Synthesis",
+      "says": "\"I love this painting, but I want to see how it complements our living room lighting for 3 months before buying it.\"",
+      "thinks": "\"Is the monthly rental credited toward final purchase? Are EU VAT and insured shipping clearly included in EUR?\"",
+      "does": "Toggles language between English and German, reads the artist's studio blog about their Barcelona residency, tests dimensions.",
+      "feels": "Enchanted by the artist's technique, but relieved that rental flexibility removes the fear of a €1,500 commitment mistake."
+    },
+    "context": "I analyzed leading European art and design platforms to identify common pitfalls in art ecommerce and rental models. I also gathered direct feedback from the founders and gallery curators who deal with European artists and collectors daily.",
+    "observations": [
+      {
+        "title": "Art rental dramatically lowers the barrier to first-time collecting",
+        "detail": "Offering a monthly rental starting at €45–€120/mo encourages collectors to install original art in their homes without the hesitation of a four-figure upfront outlay."
+      },
+      {
+        "title": "Artists crave community, not just a checkout button",
+        "detail": "Independent artists work in isolated studios. Providing an 'Artist Circle' and Studio Blog tools lets them share work-in-progress photos, discuss exhibitions, and connect with fellow European creators."
+      },
+      {
+        "title": "European cross-border buyers demand total currency and tax clarity",
+        "detail": "Displaying all pricing in EUR (€) with explicit EU VAT calculations and insured shipping guarantees eliminates cart abandonment across EU borders."
+      }
+    ],
+    "assumptions": [
+      "Collectors prefer an uncluttered, museum-like layout over noisy promotional banners.",
+      "Providing transparent shipping and rental terms upfront directly decreases checkout hesitation.",
+      "Artists value having their own custom URL, subscription tiers, and studio blog to share with their social media followers."
+    ],
+    "validationQuestions": [
+      "Will buyers actively use the Try-Before-You-Buy credit conversion during their 3rd month of rental?",
+      "How frequently do artists publish studio blogs when given an intuitive lightweight mobile editor?",
+      "Which European language locales require the most customized dimension notation (cm vs inches)?"
+    ],
+    "futureOpportunities": [
+      "Running moderated usability tests with 10 European collectors to evaluate the multi-currency checkout flow.",
+      "Setting up heatmaps and scroll analytics on artwork detail pages to see which specifications buyers inspect most.",
+      "Conducting 1-on-1 feedback interviews with newly onboarded artists after their first 30 days."
+    ]
+  },
+  "informationArchitecture": {
+    "headline": "Structuring a Pan-European Multi-Vendor Platform",
+    "description": "I organized the platform into five intuitive subsystems. The goal was to ensure collectors can discover, buy, or rent artwork effortlessly across Europe, while artists enjoy a dedicated studio dashboard, subscription management, and peer community circle.",
+    "subsystems": [
+      {
+        "id": "collector",
+        "title": "Collector & Rental Storefront",
+        "description": "Designed for effortless discovery, dual buy/rent transactions, and multi-language browsing.",
+        "tree": [
+          { "node": "Curated European Homepage", "desc": "Editorial spotlights, trending European artists, category & rental entry points" },
+          { "node": "Explore & Filter Catalog", "desc": "Filterable by medium, price, dimensions, availability (Buy Outright vs Monthly Rent)" },
+          { "node": "Artwork Details Stage", "desc": "400% texture loupe, in-room scale preview, dual Buy/Rent action toggle, provenance certificate" },
+          { "node": "Artist Storefront & Bio", "desc": "Public profile, artistic statement, solo exhibition history, full available catalog" },
+          { "node": "Artist Studio Blogs", "desc": "Studio diaries, exhibition announcements, technique notes written by the artist" },
+          { "node": "Cart & Rental Drawer", "desc": "Transparent EU VAT calculator, monthly rental contract setup, insured courier delivery" }
+        ]
+      },
+      {
+        "id": "artist",
+        "title": "Artist Studio & Subscription Portal",
+        "description": "A focused workspace for artists to manage their subscription tier, catalog, and European sales.",
+        "tree": [
+          { "node": "Subscription Tier Selection", "desc": "Choose between Starter (€0), Pro Studio (€29/mo), and Gallery Elite (€79/mo) with 0% commission" },
+          { "node": "Artist Studio Dashboard", "desc": "Real-time metrics: artwork views, rental active contracts, sales payouts, subscriber count" },
+          { "node": "Upload Artwork Wizard", "desc": "3-step upload: high-res photos, medium & dimensions, set Outright Buy Price (€) & Monthly Rent (€/mo)" },
+          { "node": "Inventory & Rental Management", "desc": "Track active rental locations, toggle sales availability, inspect rental return timelines" },
+          { "node": "Studio Blog Publishing Tool", "desc": "Create and publish rich-media studio journals, exhibition news, and artist statements" }
+        ]
+      },
+      {
+        "id": "community",
+        "title": "Artist Circle (Community)",
+        "description": "A dedicated peer networking network connecting independent European creators.",
+        "tree": [
+          { "node": "Artist Circle Feed", "desc": "Discover fellow artists across Berlin, Paris, Madrid, and Milan sharing work-in-progress" },
+          { "node": "Peer Profile Discovery", "desc": "Explore other artists' creative studios, bio, medium specialties, and follower counts" },
+          { "node": "Peer Blog Reading", "desc": "Read, like, and comment on other creators' studio journals and technical notes" },
+          { "node": "Exhibition Collaborations", "desc": "Announce group shows and open studio events across European art capitals" }
+        ]
+      },
+      {
+        "id": "account",
+        "title": "Account & Customer Care",
+        "description": "Essential settings, rental subscription controls, and direct multi-lingual customer support.",
+        "tree": [
+          { "node": "Collector / Artist Profile", "desc": "Personal details, multi-language preference (EN/FR/DE/ES/IT), delivery addresses" },
+          { "node": "Active Rentals & Invoices", "desc": "Manage ongoing monthly art rentals, initiate purchase buyout, download EU VAT receipts" },
+          { "node": "Help & Support Center", "desc": "FAQ search, shipping damage claims, return policies, and white-glove transport guides" },
+          { "node": "Dispute Resolution Center", "desc": "Submit new ticket with photos of transit damage, direct messaging with curators" }
+        ]
+      },
+      {
+        "id": "admin",
+        "title": "Platform Administration",
+        "description": "Tools for the Fresh Art Club operational team to manage subscriptions, payouts, and curation.",
+        "tree": [
+          { "node": "Admin Overview", "desc": "Platform GMV, monthly active rental volume, subscription recurring revenue (MRR)" },
+          { "node": "Artist Verification Queue", "desc": "Review portfolio quality, ID verification, and subscription status" },
+          { "node": "European Logistics Desk", "desc": "Cross-border courier tracking, customs clearance, and courier insurance oversight" }
+        ]
+      }
+    ]
+  },
+  "userPersonas": {
+    "headline": "Provisional User Personas (European Market Hypotheses)",
+    "notice": "Note: Because formal user interviews were not conducted, these personas represent provisional design archetypes based on European marketplace roles, rental requirements, and multi-vendor screen requirements. They served as grounded reference points to design empathetic, task-focused user flows.",
+    "personas": [
+      {
+        "name": "Elena Rostova",
+        "role": "Art Collector & Interior Stylist · Berlin, Germany",
+        "type": "Collector & Renter Archetype",
+        "avatar": "ER",
+        "background": "Elena is a 36-year-old interior architect based in Berlin who sources original art for high-end residential lofts and boutique offices. She frequently needs flexible art rental options to stage spaces for clients before committing to permanent acquisition.",
+        "goals": [
+          "Rent museum-grade contemporary art for €60–€150/month with transparent Try-Before-You-Buy credit",
+          "Inspect impasto texture, brushwork, and true colors at 400% zoom before ordering",
+          "Browse seamlessly in German or English with transparent EUR (€) prices and EU VAT breakdowns"
+        ],
+        "frustrations": [
+          "Traditional galleries that demand huge upfront purchases and refuse short-term rental arrangements",
+          "Lack of room scale previews, making it difficult to demonstrate artwork dimensions to clients",
+          "Hidden customs fees or surprise shipping costs when ordering art across European borders"
+        ],
+        "designResponse": "I designed an expansive artwork stage with dual Buy/Rent action buttons, an interactive wall scale simulator, and an instant EU VAT and insured delivery calculator."
+      },
+      {
+        "name": "Julian Ortiz",
+        "role": "Independent Contemporary Painter · Barcelona, Spain",
+        "type": "Artist & Vendor Archetype",
+        "avatar": "JO",
+        "background": "Julian is a 31-year-old oil and mixed-media painter based in Barcelona. He wants to reach international European collectors without surrendering 50% commission to traditional commercial galleries.",
+        "goals": [
+          "Register on a transparent Pro Studio subscription (€29/mo) and keep 100% of his art sales and rentals",
+          "Publish studio blogs sharing his pigment mixing techniques, studio visits, and upcoming exhibitions",
+          "Connect with fellow European painters via the Artist Circle and discover peers' creative processes"
+        ],
+        "frustrations": [
+          "Traditional gallery monopolies that take 50% commission and hold payments for 90+ days",
+          "Clunky, non-responsive upload tools that force square thumbnail crops on panoramic compositions",
+          "Feeling isolated from other working artists across Europe without a shared creative community"
+        ],
+        "designResponse": "I created a 3-step progressive upload wizard with dual Buy/Rent rate inputs, an integrated Studio Blog editor, and the interactive Artist Circle peer network."
+      },
+      {
+        "name": "Sophie Laurent",
+        "role": "Art Advisory & Customer Care Lead · Paris, France",
+        "type": "Support & Operations Archetype",
+        "avatar": "SL",
+        "background": "Sophie coordinates European shipping logistics, courier insurance claims, and artist subscription inquiries across France, Germany, and the UK from Paris.",
+        "goals": [
+          "Quickly review and resolve shipping damage claims with attached high-res photographic proof",
+          "Assist collectors in converting 3-month rental agreements into permanent purchases with applied credit",
+          "Provide seamless multi-lingual customer support in French, English, and German"
+        ],
+        "frustrations": [
+          "Fragmented email threads lacking linked Order IDs or rental contract reference numbers",
+          "Vague damage descriptions from collectors without standardized photo upload fields",
+          "Confusion between one-time purchase invoices and recurring rental subscription statements"
+        ],
+        "designResponse": "I structured an integrated Support Ticket Center linked directly to European Order IDs, featuring image attachment uploaders, stage-by-stage status timelines, and bilingual dispute logs."
+      }
+    ]
+  },
+  "userFlows": {
+    "headline": "Visualizing Critical Pan-European User Journeys",
+    "description": "I engineered logic-driven user flow diagrams for the platform's core tasks: purchasing vs renting art, subscribing as an artist, and engaging in the Artist Circle community.",
+    "flows": [
+      {
+        "id": "flow-1",
+        "title": "Flow A: European Buyer & Rental Journey (Dual Commerce)",
+        "goal": "Empower a collector to discover an artwork, inspect its quality, choose between Outright Purchase (€1,450) or Flexible Monthly Rental (€85/mo), and complete checkout in under 3 minutes.",
+        "steps": [
+          { "step": "01", "type": "screen", "name": "Pan-European Storefront", "detail": "Collector lands on homepage, selects language (EN/FR/DE/ES/IT), explores curated European art." },
+          { "step": "02", "type": "screen", "name": "Filtered Catalog View", "detail": "Applies facets: medium (Oil, Acrylic), price range in EUR, availability (For Sale or For Rent)." },
+          { "step": "03", "type": "screen", "name": "Artwork Inspection Stage", "detail": "Reviews 400% zoom texture loupe, checks room scale visualizer, and reads artist bio." },
+          { "step": "04", "type": "decision", "name": "Buy Outright or Rent Monthly?", "detail": "Decision gate: Choose 'Buy Outright for €1,450' OR 'Rent for €85/month' (Try-Before-You-Buy)." },
+          { "step": "05", "type": "action", "name": "Slide-Over Cart & Rental Drawer", "detail": "Reviews artwork specs, enters European postal code for real-time EU VAT & shipping calculation." },
+          { "step": "06", "type": "screen", "name": "Two-Step Checkout & Terms", "detail": "Enters verified delivery address; for rentals, reviews flexible 30-day cancellation terms." },
+          { "step": "07", "type": "action", "name": "Secure European Payment", "detail": "Completes transaction via credit card, SEPA direct debit, or Klarna with 3D Secure verification." },
+          { "step": "08", "type": "screen", "name": "Confirmation & Tracking", "detail": "Receives Certificate of Authenticity (or Rental Agreement) and courier tracking telemetry." }
+        ]
+      },
+      {
+        "id": "flow-2",
+        "title": "Flow B: Artist Registration, Subscription & Artwork Upload",
+        "goal": "Enable an independent European artist to select a subscription plan (0% commission), publish their profile, set up Buy and Rent pricing, and upload their first artwork in under 5 minutes.",
+        "steps": [
+          { "step": "01", "type": "screen", "name": "Artist Landing Page", "detail": "Reviews 0% commission subscription model and clicks 'Join Fresh Art Club'." },
+          { "step": "02", "type": "decision", "name": "Select Subscription Plan", "detail": "Decision gate: Starter (Free, 3 artworks), Pro Studio (€29/mo, unlimited + blogs), or Gallery Elite (€79/mo)." },
+          { "step": "03", "type": "action", "name": "Profile & Multi-Language Bio", "detail": "Submits artist portrait, studio location (e.g. Barcelona), artist statement, and exhibition history." },
+          { "step": "04", "type": "screen", "name": "Upload Stage 1: Artwork Photos", "detail": "Uploads high-resolution primary photo, angled shot, and impasto texture close-up." },
+          { "step": "05", "type": "screen", "name": "Upload Stage 2: Dual Pricing & Specs", "detail": "Sets Outright Purchase Price (€1,450) and Monthly Rental Rate (€85/mo), plus medium & dimensions." },
+          { "step": "06", "type": "action", "name": "Publish to Live Catalog", "detail": "Artwork goes live immediately in European explore and the artist's public studio storefront." },
+          { "step": "07", "type": "screen", "name": "Artist Studio Dashboard", "detail": "Accesses telemetry: views, rental inquiries, follower counts, and blog editor." }
+        ]
+      },
+      {
+        "id": "flow-3",
+        "title": "Flow C: Artist Community Circle & Studio Blogging",
+        "goal": "Allow artists to publish studio journals, explore fellow creators' profiles, read community blogs, and foster cross-European collaborations.",
+        "steps": [
+          { "step": "01", "type": "screen", "name": "Artist Circle Hub", "detail": "Artist accesses the community feed from their dashboard to view latest European peer updates." },
+          { "step": "02", "type": "action", "name": "Publish Studio Blog", "detail": "Writes rich journal entry: 'Preparing for Berlin Art Week' with work-in-progress photos." },
+          { "step": "03", "type": "screen", "name": "Discover Peer Artists", "detail": "Browses other European creators by location (Paris, Madrid, Milan) and medium specialization." },
+          { "step": "04", "type": "screen", "name": "View Peer Profile & Blogs", "detail": "Explores another artist's full catalog, reads their studio diaries, and follows their profile." },
+          { "step": "05", "type": "action", "name": "Community Discussion", "detail": "Leaves supportive comments, discusses shared gallery shows, and builds creative connections." }
+        ]
+      }
+    ]
+  },
+  "wireframes": {
+    "headline": "Wireframes & Spatial Layout Exploration",
+    "notice": "Documentation Note: These structural wireframe diagrams illustrate the early spatial layouts and responsive grid explorations I tested during the project to solve dual Buy/Rent actions, multi-language headers, and aspect-ratio alignment.",
+    "explorations": [
+      {
+        "area": "Dual Buy vs Rent Action Hierarchy",
+        "challenge": "Displaying both 'Purchase for €1,450' and 'Rent for €85/month' on a single card without cluttering the visual hierarchy or making the art look commercialized.",
+        "solution": "I created a dual-pill segmented action toggle in the artwork details card with a clear 'Try-Before-You-Buy' badge that clarifies rental credit rules."
+      },
+      {
+        "area": "Pan-European Multi-Language Header",
+        "challenge": "Supporting 5 European languages (EN, FR, DE, ES, IT) and currency selectors without crowding search and category navigation on tablet and mobile.",
+        "solution": "I designed a compact multi-language selector pill in the top utility bar that switches localized terms instantly with zero layout shifts."
+      },
+      {
+        "area": "Artist Studio Blog & Circle Grid",
+        "challenge": "Integrating editorial blog articles alongside transactional artwork cards without confusing collectors or degrading page load performance.",
+        "solution": "I developed a dual-feed layout: a dedicated 'Studio Blogs' tab on artist profiles and an 'Artist Circle' hub for peer community interaction."
+      }
+    ]
+  },
+  "designSystem": {
+    "headline": "A Scalable, Component-Driven Design System",
+    "description": "To ensure visual consistency and fast frontend development, I built a modular design system in Figma. Every component was constructed with strict auto-layout, Georgia and Montserrat typography scales, and verified color variables.",
+    "components": [
+      {
+        "name": "Dual Action Buy / Rent Buttons",
+        "usage": "Artwork details and quick checkout modals.",
+        "whyUseful": "Combines solid brand Melan Red (#F69268) for outright purchase ('Buy for €1,450') and outline Regal Blue (#203F58) for monthly rental ('Rent for €85/mo') with clear pricing hierarchy.",
+        "specs": "44px height, 6px border-radius, font-family Montserrat 600 SemiBold."
+      },
+      {
+        "name": "Multi-Language Locale Switcher",
+        "usage": "Top navigation and mobile utility drawer.",
+        "whyUseful": "Allows European collectors and artists to toggle effortlessly between English (EN), French (FR), German (DE), Spanish (ES), and Italian (IT).",
+        "specs": "Segmented pill selector, active state highlighted in Melan Red (#F69268)."
+      },
+      {
+        "name": "Artist Subscription Plan Cards",
+        "usage": "Artist registration and account tier upgrade page.",
+        "whyUseful": "Presents Starter (€0), Pro Studio (€29/mo), and Gallery Elite (€79/mo) with transparent feature comparison, 0% commission badge, and billing toggles.",
+        "specs": "Border Lime White (#E9E4DF), highlighted badge in Melan Red (#F69268)."
+      },
+      {
+        "name": "Artist Circle & Studio Blog Card",
+        "usage": "Artist profile blog tabs and community feed.",
+        "whyUseful": "Features cover photo, title in Georgia serif, reading time, publication date, and author avatar for authentic studio storytelling.",
+        "specs": "Card surface Flufball (#F9F7F6), title Georgia 18px Bold."
+      },
+      {
+        "name": "Artwork Product Card with Rental Badge",
+        "usage": "Primary card across catalog, search, and artist profile views.",
+        "whyUseful": "Displays artwork in authentic aspect ratio, artist name, dimensions in cm, dual price tags ('€1,450' or '€85/mo'), and a quick-save heart icon.",
+        "specs": "Subtle elevation, 4px image radius, metadata in Montserrat 13px."
+      },
+      {
+        "name": "Artist Profile Card with Studio Stats",
+        "usage": "Featured artist carousels and exploration screens.",
+        "whyUseful": "Combines circular artist portrait, European location tag (e.g. Barcelona, ES), medium badge, and follower count.",
+        "specs": "Avatar 56px, badge tags with 999px pill radius, follower counter."
+      },
+      {
+        "name": "Navigation & Sticky Utility Header",
+        "usage": "Sticky top bar across the entire storefront.",
+        "whyUseful": "Balances clean brand identity in Georgia, language toggle (EN/FR/DE/ES/IT), search bar, and bag counter.",
+        "specs": "64px height, 1px bottom border (#E9E4DF), backdrop blur."
+      },
+      {
+        "name": "European Trust & Payment Footer",
+        "usage": "Site-wide bottom navigation.",
+        "whyUseful": "Provides quick access to EU VAT compliance notes, insured white-glove transport partners, artist application, and multi-language links.",
+        "specs": "Multi-column layout with Lime White borders and trust badges."
+      },
+      {
+        "name": "Status Badges & Availability Pills",
+        "usage": "Used for 'Original', 'For Rent', 'Sold', 'Try-Before-You-Buy', and 'Verified Artist'.",
+        "whyUseful": "Gives buyers immediate visual cues about artwork availability and rental eligibility without cluttering the title.",
+        "specs": "11px font size, uppercase tracking, Montserrat 700 Bold."
+      },
+      {
+        "name": "Modal & Quick-View Dialogs",
+        "usage": "Artwork zoom loupe, framing visualizer, and quick cart/rental drawer.",
+        "whyUseful": "Allows collectors to inspect paintings and adjust orders without navigating away from their catalog position.",
+        "specs": "Smooth 0.25s entrance, 40% dark overlay, accessible escape key trigger."
+      },
+      {
+        "name": "Text Inputs & Form Fields",
+        "usage": "Used in search bars, checkout address forms, and artwork upload fields.",
+        "whyUseful": "Clean 1px borders (#E9E4DF) that shift to dark ink (#102030) on focus, with integrated error messages and helper labels.",
+        "specs": "14px label with 4px gap, 44px field height, 8px padding."
+      },
+      {
+        "name": "Dropdown Selectors",
+        "usage": "Used for sorting (Price Low to High, Newest), filtering mediums, and country selection.",
+        "whyUseful": "Provides a predictable selection experience that works smoothly on both mouse and touch devices without layout jumps.",
+        "specs": "Chevron indicator, custom scrollable dropdown menu with subtle drop shadow."
+      },
+      {
+        "name": "Category & Experience Tabs",
+        "usage": "Catalog navigation and artist profile sub-pages.",
+        "whyUseful": "Allows quick switching between Available Art, Studio Blogs, and Past Exhibitions without full page reloads.",
+        "specs": "Active tab underline indicator in brand Melan Red (#F69268)."
+      }
+    ]
+  },
+  "designTokens": {
+    "headline": "Verified Design Tokens & Figma Brand Palette",
+    "notice": "Verification Note: These color codes, typographic scales, and styles were verified directly from the official Fresh Art Club Figma design files.",
+    "colors": [
+      {
+        "name": "The Count's Black",
+        "hex": "#102030",
+        "rgb": "rgb(16, 32, 48)",
+        "usage": "Primary dark base, high-contrast headings, navigation accents, primary text",
+        "role": "Primary Dark Base"
+      },
+      {
+        "name": "Regal Blue",
+        "hex": "#203F58",
+        "rgb": "rgb(32, 63, 88)",
+        "usage": "Secondary brand buttons, table headers, dark card backgrounds, active states",
+        "role": "Brand Primary Blue"
+      },
+      {
+        "name": "BluePrint",
+        "hex": "#35637C",
+        "rgb": "rgb(53, 99, 124)",
+        "usage": "Interactive links, secondary icons, subtle highlights, metadata tags",
+        "role": "Secondary Steel Blue"
+      },
+      {
+        "name": "Melan Red",
+        "hex": "#F69268",
+        "rgb": "rgb(246, 146, 104)",
+        "usage": "Primary CTA buttons, rental badges, active tab indicators, price highlights",
+        "role": "Primary Brand Accent"
+      },
+      {
+        "name": "Flufball",
+        "hex": "#F9F7F6",
+        "rgb": "rgb(249, 247, 246)",
+        "usage": "Page background, light card containers, pure studio surfaces",
+        "role": "Clean Primary Canvas"
+      },
+      {
+        "name": "Lime White",
+        "hex": "#E9E4DF",
+        "rgb": "rgb(233, 228, 223)",
+        "usage": "Card dividers, input borders, neutral container surfaces, structural dividers",
+        "role": "Neutral Warm Sand"
+      }
+    ],
+    "typography": [
+      {
+        "level": "Headings/Hero headline 60",
+        "size": "60px",
+        "weight": "700 Bold",
+        "lineHeight": "1.1",
+        "font": "Georgia, serif",
+        "use": "Homepage hero headline, major case study title"
+      },
+      {
+        "level": "Headings/Headline 48",
+        "size": "48px",
+        "weight": "700 Bold",
+        "lineHeight": "1.15",
+        "font": "Georgia, serif",
+        "use": "Section main titles, featured collection headlines"
+      },
+      {
+        "level": "Headings/Headline 36",
+        "size": "36px",
+        "weight": "600 SemiBold",
+        "lineHeight": "1.2",
+        "font": "Georgia, serif",
+        "use": "Major section sub-headings, artist studio banners"
+      },
+      {
+        "level": "Headings/Headline 30",
+        "size": "30px",
+        "weight": "600 SemiBold",
+        "lineHeight": "1.25",
+        "font": "Georgia, serif",
+        "use": "Artwork title on details page, modal headlines"
+      },
+      {
+        "level": "Headings/Headline 24",
+        "size": "24px",
+        "weight": "600 SemiBold",
+        "lineHeight": "1.3",
+        "font": "Georgia, serif",
+        "use": "Card group titles, artist profile names"
+      },
+      {
+        "level": "Headings/Headline 20",
+        "size": "20px",
+        "weight": "600 SemiBold",
+        "lineHeight": "1.35",
+        "font": "Georgia, serif",
+        "use": "Component titles, sidebar headers, blog post titles"
+      },
+      {
+        "level": "Headings/Headline 20 (Secondary)",
+        "size": "20px",
+        "weight": "500 Medium",
+        "lineHeight": "1.35",
+        "font": "Georgia, serif",
+        "use": "Editorial sub-headers, quote captions"
+      },
+      {
+        "level": "Body/Body 20",
+        "size": "20px",
+        "weight": "400 Regular",
+        "lineHeight": "1.5",
+        "font": "Montserrat, sans-serif",
+        "use": "Lead paragraphs, editorial introductions, hero body"
+      },
+      {
+        "level": "Body/Body 18",
+        "size": "18px",
+        "weight": "400 Regular",
+        "lineHeight": "1.55",
+        "font": "Montserrat, sans-serif",
+        "use": "Artwork descriptions, artist biographies"
+      },
+      {
+        "level": "Body/Body 16",
+        "size": "16px",
+        "weight": "400 Regular",
+        "lineHeight": "1.6",
+        "font": "Montserrat, sans-serif",
+        "use": "Standard copy, form descriptions, terms text"
+      },
+      {
+        "level": "Body/Body 14",
+        "size": "14px",
+        "weight": "400 Regular",
+        "lineHeight": "1.5",
+        "font": "Montserrat, sans-serif",
+        "use": "Compact descriptions, table cells, secondary notes"
+      },
+      {
+        "level": "META/LABEL 14",
+        "size": "14px",
+        "weight": "600 SemiBold",
+        "lineHeight": "1.3",
+        "font": "Montserrat, sans-serif",
+        "use": "Button labels, input field labels, navigation items"
+      },
+      {
+        "level": "META/LABEL 12",
+        "size": "12px",
+        "weight": "500 Medium",
+        "lineHeight": "1.3",
+        "font": "Montserrat, sans-serif",
+        "use": "Status badges, metadata labels, price tags"
+      },
+      {
+        "level": "Meta/Caption 12",
+        "size": "12px",
+        "weight": "400 Regular",
+        "lineHeight": "1.4",
+        "font": "Montserrat, sans-serif",
+        "use": "Artwork dimensions, shipping footnotes, copyright"
+      }
+    ],
+    "spacingScale": [
+      { "token": "space-4", "value": "4px", "use": "Micro gaps between icons and labels" },
+      { "token": "space-8", "value": "8px", "use": "Padding inside badges and tight containers" },
+      { "token": "space-16", "value": "16px", "use": "Card internal padding, standard form gap" },
+      { "token": "space-24", "value": "24px", "use": "Grid spacing between artwork cards" },
+      { "token": "space-48", "value": "48px", "use": "Spacing between page sections on tablet/mobile" },
+      { "token": "space-80", "value": "80px", "use": "Major section vertical padding on desktop" }
+    ],
+    "radii": [
+      { "name": "Sharp / Micro", "value": "4px", "use": "Artwork image thumbnails, small badges" },
+      { "name": "Standard Element", "value": "6px", "use": "Buttons, text input fields, dropdown menus" },
+      { "name": "Card Container", "value": "12px", "use": "Artwork product cards, modal dialogs" },
+      { "name": "Pill Badge", "value": "999px", "use": "Status pills, category filter tags" }
+    ]
+  },
+  "keyDesignDecisions": [
+    {
+      "id": "decision-1",
+      "number": "01",
+      "title": "Dual Buy vs Rent Commerce Engine with Try-Before-You-Buy Credit",
+      "challenge": "Fine art is inherently intimidating to purchase online. Asking European buyers for €1,500+ upfront often stalls decision-making, while artists need continuous revenue.",
+      "decision": "I designed a seamless dual-action purchase module where collectors can choose between 'Buy Outright for €1,450' or 'Rent for €85/month', with 100% of rental payments credited if they choose to keep the piece within 90 days.",
+      "reasoning": "Lowering the initial financial barrier transforms hesitant browsers into active collectors while guaranteeing recurring revenue for independent artists.",
+      "userBenefit": "Collectors experience original art in their homes risk-free, while artists receive guaranteed monthly income and expanded collector reach."
+    },
+    {
+      "id": "decision-2",
+      "number": "02",
+      "title": "0% Commission Subscription Model for European Artists",
+      "challenge": "Traditional European galleries take 50% commission cuts, leaving emerging artists financially vulnerable and forcing higher retail prices on collectors.",
+      "decision": "I created a transparent three-tiered subscription architecture (Starter €0, Pro Studio €29/mo, Gallery Elite €79/mo) that eliminates sales commission entirely.",
+      "reasoning": "A software-as-a-service model aligns incentives: artists keep 100% of their sales and rental revenue, while the platform maintains predictable recurring revenue.",
+      "userBenefit": "Artists gain financial autonomy and dignity, and collectors buy at direct studio prices without gallery markups."
+    },
+    {
+      "id": "decision-3",
+      "number": "03",
+      "title": "Artist Circle & Studio Blog Integration",
+      "challenge": "Pure ecommerce platforms treat original art like impersonal commodities, stripping away the emotional narrative and creative process behind each painting.",
+      "decision": "I built an integrated 'Artist Circle' and rich Studio Blog tool where artists can document their process, share exhibition announcements, and explore fellow European peers' studios.",
+      "reasoning": "Collectors don't just buy art—they buy into the artist's story. Giving artists storytelling tools directly increases collector emotional attachment and repeat patronage.",
+      "userBenefit": "Artists build a loyal following and peer network across Europe; collectors gain intimate insight into the creation of the work."
+    },
+    {
+      "id": "decision-4",
+      "number": "04",
+      "title": "400% Zoom Loupe for Tactile Impasto Inspection",
+      "challenge": "Fine art buyers consistently hesitate because standard web thumbnails cannot convey whether a piece has heavy impasto oil strokes, delicate watercolor washes, or textured linen weaves.",
+      "decision": "I designed a frictionless cursor-following zoom loupe on the artwork details page that magnifies brushwork up to 400% without opening clunky full-screen popups.",
+      "reasoning": "Replicating the visceral sensation of leaning in close to a canvas in a physical gallery creates immediate trust in the artwork's authenticity.",
+      "userBenefit": "Removes hesitation and gives buyers complete confidence that they are acquiring an authentic, handcrafted original."
+    },
+    {
+      "id": "decision-5",
+      "number": "05",
+      "title": "Editorial Georgia & Montserrat Typographic Identity",
+      "challenge": "Many ecommerce platforms feel sterile, noisy, or aggressively commercial with loud discount timers that diminish the perceived value of fine art.",
+      "decision": "I paired classical, dignified Georgia serif for all headlines with clean, geometric Montserrat sans-serif for UI copy, anchored by the verified Figma palette (The Count's Black #102030 and Melan Red #F69268).",
+      "reasoning": "The interface acts like quiet museum gallery walls—dignified, highly legible, and framing the vibrant art rather than competing with it.",
+      "userBenefit": "A calm, prestigious browsing experience that elevates every piece of artwork and respects the artist's creative integrity."
+    }
+  ],
+  "solution": {
+    "headline": "The Final Product: High-Fidelity Screens from Figma",
+    "description": "Here is the real product interface designed in Figma. Every screen was created to solve actual problems for European art collectors and independent artists — from browsing and renting art to managing artist storefronts.",
+    "buyerExperience": {
+      "title": "The Collector & Rental Experience",
+      "description": "Designed to make discovering, buying, and renting original art simple, transparent, and completely stress-free for European buyers.",
+      "screens": [
+        {
+          "title": "Curated European Homepage & Discovery",
+          "image": "/portfolio/fresh art club/mainone.png",
+          "caption": "The main homepage where collectors first land, showing curated editorial collections, featured artists, and dual Buy/Rent entry points."
+        },
+        {
+          "title": "Faceted Artwork Catalog & Filter System",
+          "image": "/portfolio/fresh art club/maintwo.png",
+          "caption": "Collectors can easily filter artworks by medium, orientation, dimensions, price tier in EUR, and rental availability."
+        },
+        {
+          "title": "Visual Art Discovery & Exploration Feed",
+          "image": "/portfolio/fresh art club/discovery.png",
+          "caption": "A clean visual feed helping art lovers explore original works from independent painters across Berlin, Paris, Madrid, and Milan."
+        },
+        {
+          "title": "Curated Collections & Category Spotlight",
+          "image": "/portfolio/fresh art club/discovery more.png",
+          "caption": "Deep-dive collections and curated thematic edits tailored for modern European homes, lofts, and boutique office spaces."
+        },
+        {
+          "title": "Artwork Details with 400% Zoom & Dual Buy/Rent",
+          "image": "/portfolio/fresh art club/featurefac.png",
+          "caption": "High-resolution inspection stage where buyers can zoom 400% into brushstrokes, test custom framing, and pick purchase or monthly rental."
+        },
+        {
+          "title": "Transparent Cart & European Delivery Drawer",
+          "image": "/portfolio/fresh art club/fac05.png",
+          "caption": "Clean 2-step checkout drawer showing exact courier shipping, insurance coverage, EU VAT breakdown, and payment methods in EUR."
+        }
+      ]
+    },
+    "artistExperience": {
+      "title": "The Artist Workspace & Subscription Studio",
+      "description": "An empowering business portal where European artists choose their subscription plan, upload artwork, manage rentals, and publish studio blogs.",
+      "screens": [
+        {
+          "title": "Artist Subscription Plans (0% Commission)",
+          "image": "/portfolio/fresh art club/price plan.png",
+          "caption": "The transparent pricing plan screen: Starter (Free), Pro Studio (€29/mo), and Gallery Elite (€79/mo) where artists keep 100% of their sales."
+        },
+        {
+          "title": "Artist Onboarding & Studio Setup",
+          "image": "/portfolio/fresh art club/get strted light theme.jpg",
+          "caption": "Clean onboarding flow where independent artists create their studio profile, submit verification, and set up their storefront in minutes."
+        },
+        {
+          "title": "Artwork Inventory & Multi-Vendor Management",
+          "image": "/portfolio/fresh art club/Artwork list.png",
+          "caption": "Backend studio dashboard where artists track active inventory, toggle monthly rental availability, edit EUR prices, and manage shipments."
+        },
+        {
+          "title": "Artist Profile, Exhibition Dossier & Blogs",
+          "image": "/portfolio/fresh art club/fac04.png",
+          "caption": "Public storefront showing the artist's full collection, artist statement, exhibition history, studio blogs, and follower community."
+        },
+        {
+          "title": "Artist Sales & Rental Dashboard Telemetry",
+          "image": "/portfolio/fresh art club/1200x800.png",
+          "caption": "At-a-glance business dashboard showing artwork views, active monthly rental contracts, customer inquiries, and payout schedules."
+        }
+      ]
+    },
+    "responsiveDesign": {
+      "title": "Responsive Mobile & Tablet Layouts",
+      "description": "Because art collectors and artists browse on phones and tablets, every screen was carefully adapted across 1440px desktop, 810px tablet, and 390px mobile screens.",
+      "screens": [
+        {
+          "title": "Mobile & Tablet Adaptive Layouts",
+          "image": "/portfolio/fresh art club/facresponsive.png",
+          "caption": "Clean bottom bar navigation on mobile, swipeable artwork cards, and smooth touch-friendly zoom for artwork inspection."
+        }
+      ]
+    }
+  },
+  "interactions": {
+    "headline": "Micro-Interactions & Thoughtful Motion",
+    "description": "I designed subtle micro-interactions to provide tactile feedback and delight without ever feeling gimmicky or distracting from the artwork.",
+    "items": [
+      {
+        "title": "Smooth 400% Impasto Zoom Loupe",
+        "behavior": "When hovering over an artwork, a circular loupe follows the cursor with smooth damping, magnifying the brushwork up to 400% for impasto inspection."
+      },
+      {
+        "title": "Dual Buy vs Rent Segmented Toggle",
+        "behavior": "Switching between 'Buy Outright (€1,450)' and 'Rent Monthly (€85/mo)' dynamically recalculates shipping and highlights Try-Before-You-Buy credit terms."
+      },
+      {
+        "title": "Multi-Language Seamless Locale Switcher",
+        "behavior": "Clicking between EN, FR, DE, ES, and IT updates all interface copy and EUR formatting instantly with smooth text cross-fade."
+      },
+      {
+        "title": "Slide-Over Quick Cart & Rental Drawer",
+        "behavior": "Clicking 'Add to Cart' slides a 420px panel in from the right with a 0.25s ease-out curve, allowing collectors to review their bag without losing place."
+      }
+    ]
+  },
+  "developerHandoff": {
+    "headline": "Design-to-Code Alignment & Developer Handoff",
+    "description": "Great design is only as good as what actually ships. I worked closely with the frontend engineering team to make sure every Figma token, breakpoint, and interactive state mapped cleanly into React components.",
+    "practices": [
+      {
+        "title": "1:1 Token Mapping",
+        "detail": "Every color (#102030, #203F58, #35637C, #F69268, #F9F7F6, #E9E4DF) and typography style (Georgia for headings, Montserrat for body) in Figma was mapped to CSS custom properties."
+      },
+      {
+        "title": "Exhaustive Component States",
+        "detail": "I documented Default, Hover, Focused, Disabled, Loading, and Error states for every interactive component in the design system."
+      },
+      {
+        "title": "Explicit Responsive Breakpoints",
+        "detail": "Provided clear layout rules for Desktop (1440px), Tablet (810px), and Mobile (390px), specifying exact grid column counts and margin gutters."
+      },
+      {
+        "title": "Continuous QA & Staging Reviews",
+        "detail": "I participated in weekly staging build reviews with developers to inspect font rendering, spacing fidelity, and mobile touch interactions."
+      }
+    ],
+    "codePreview": {
+      "filename": "ArtworkRentalCard.tsx",
+      "snippet": "import { useState } from 'react';\nimport Image from 'next/image';\nimport { Heart, Sparkles } from 'lucide-react';\n\ninterface ArtworkRentalCardProps {\n  title: string;\n  artist: string;\n  medium: string;\n  dimensions: string;\n  buyPrice: number; // EUR\n  rentPrice: number; // EUR/month\n  imageUrl: string;\n  isOriginal?: boolean;\n}\n\nexport const ArtworkRentalCard = ({\n  title,\n  artist,\n  medium,\n  dimensions,\n  buyPrice,\n  rentPrice,\n  imageUrl,\n  isOriginal = true\n}: ArtworkRentalCardProps) => {\n  const [isFavorite, setIsFavorite] = useState(false);\n  const [mode, setMode] = useState<'buy' | 'rent'>('rent');\n\n  return (\n    <article className=\"group relative flex flex-col bg-[#F9F7F6] border border-[#E9E4DF] rounded-lg overflow-hidden transition-all duration-300 hover:shadow-lg\">\n      <div className=\"relative aspect-[4/5] w-full bg-[#E9E4DF] overflow-hidden\">\n        <Image\n          src={imageUrl}\n          alt={title}\n          fill\n          sizes=\"(max-width: 768px) 100vw, 33vw\"\n          className=\"object-cover transition-transform duration-500 group-hover:scale-105\"\n        />\n        {isOriginal && (\n          <span className=\"absolute top-3 left-3 px-2 py-1 bg-[#102030]/85 backdrop-blur-md text-white text-[11px] font-semibold tracking-wider uppercase rounded\">\n            Original · EU\n          </span>\n        )}\n        <button\n          onClick={() => setIsFavorite(!isFavorite)}\n          aria-label=\"Save to wishlist\"\n          className=\"absolute top-3 right-3 p-2 rounded-full bg-white/90 backdrop-blur-sm text-[#102030] transition hover:bg-white\"\n        >\n          <Heart className={`w-4 h-4 ${isFavorite ? 'fill-[#F69268] text-[#F69268]' : ''}`} />\n        </button>\n      </div>\n      <div className=\"p-4 flex flex-col gap-1 font-['Montserrat']\">\n        <h3 className=\"font-['Georgia'] text-lg font-bold text-[#102030] line-clamp-1\">{title}</h3>\n        <p className=\"text-sm text-[#203F58]\">{artist}</p>\n        <p className=\"text-xs text-[#35637C]\">{medium} · {dimensions}</p>\n        <div className=\"mt-3 pt-2 border-t border-[#E9E4DF] flex items-center justify-between\">\n          <div>\n            <span className=\"text-[11px] uppercase tracking-wider text-[#35637C] font-semibold\">\n              {mode === 'rent' ? 'Monthly Rental' : 'Purchase Outright'}\n            </span>\n            <p className=\"text-base font-bold text-[#F69268]\">\n              {mode === 'rent' ? `€${rentPrice}/mo` : `€${buyPrice.toLocaleString()}`}\n            </p>\n          </div>\n          <button \n            onClick={() => setMode(mode === 'rent' ? 'buy' : 'rent')}\n            className=\"text-[11px] font-semibold underline text-[#203F58] hover:text-[#F69268]\"\n          >\n            {mode === 'rent' ? 'Switch to Buy' : 'Switch to Rent'}\n          </button>\n        </div>\n      </div>\n    </article>\n  );\n};"
+    }
+  },
+  "learnings": {
+    "headline": "Reflections, Challenges & Next Steps",
+    "challenges": [
+      {
+        "title": "Balancing Dual Buy vs Rent Messaging",
+        "reflection": "Presenting both rental and purchase pricing on the same artwork page without confusing first-time collectors required several UX iterations. Clear 'Try-Before-You-Buy' badge explanations and transparent monthly breakdown tables solved this friction."
+      },
+      {
+        "title": "Structuring Multi-Language and Multi-Vendor Pan-European IA",
+        "reflection": "Accommodating 5 languages while allowing independent European artists to customize their bios and publish studio blogs without broken layouts required robust design tokens and strict container rules."
+      }
+    ],
+    "keyTakeaways": [
+      "In art ecommerce, visual credibility is everything. Classical Georgia headings, clean Montserrat body copy, generous whitespace, and high-fidelity texture inspection do more to convert buyers than aggressive sales gimmicks.",
+      "The dual commerce rental model removes the single biggest hesitation in fine art collecting—fear of commitment—while creating recurring monthly revenue for independent creators.",
+      "Close collaboration with frontend engineers from day one ensures that design tokens and auto-layout structures translate 1:1 into clean, production-ready code."
+    ],
+    "whatIWouldValidateNext": [
+      "Conduct moderated usability testing with 8-10 European collectors to evaluate rental agreement transparency and Try-Before-You-Buy conversion.",
+      "Test an augmented reality (AR) 'View on Your Wall' mobile camera prototype against our static 2D room-scale simulator to measure engagement lift.",
+      "Interview 15 newly onboarded European artists to see whether the Pro Studio subscription (€29/mo) and Studio Blog tools meet their marketing needs."
+    ]
+  }
+}

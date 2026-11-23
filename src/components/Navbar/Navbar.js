@@ -254,7 +254,7 @@ export default function Navbar({ activeSection = 'hero' }) {
                 onClick={(e) => handleNavClick(e, 'projects')}
               >
                 {/* <span className={styles.cellNum}>03</span> */}
-                <span>WORK (50+)</span>
+                <span>CASE STUDIES (50+)</span>
                 <ChevronDown size={13} className={`${styles.navChevron} ${isMegaMenuOpen ? styles.navChevronActive : ''}`} />
               </Link>
             </div>
@@ -368,7 +368,7 @@ export default function Navbar({ activeSection = 'hero' }) {
               onClick={(e) => handleNavClick(e, 'projects')}
             >
               <span className={styles.drawerNavNumber}>03</span>
-              <span className={styles.drawerNavLabel}>WORK (50+)</span>
+              <span className={styles.drawerNavLabel}>CASE STUDIES (50+)</span>
             </Link>
 
             <Link
