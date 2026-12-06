@@ -1,22 +1,11 @@
-'use client';
-
 import React from 'react';
-import {
-  MvHeader,
-  MvCase,
-  MvCta,
-  MvFooter,
-  MvPageTrans,
-} from '@/components/voss';
+import MenoaCaseStudyView from '@/components/menoa/MenoaCaseStudyView';
 
-export default function NeuroKaizenWorkPage() {
-  return (
-    <main style={{ minHeight: '100vh', background: '#0B0F14', color: '#E6EDF3' }}>
-      <MvPageTrans />
-      <MvHeader links="Home:/, Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
-      <MvCase slug="neuro-kaizen" />
-      <MvCta />
-      <MvFooter pages="Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
-    </main>
-  );
+export const metadata = {
+  title: 'Neuro Kaizen — Case Study',
+  description: 'B2B cognitive performance SaaS dashboard product design.',
+};
+
+export default function NeuroKaizenPage() {
+  return <MenoaCaseStudyView slug="neuro-kaizen" />;
 }

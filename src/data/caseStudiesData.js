@@ -1906,6 +1906,59 @@ export const curatedCaseStudies = {
 };
 
 curatedCaseStudies['milo'] = curatedCaseStudies['milo-luxury-residence'];
+curatedCaseStudies['stockmate'] = curatedCaseStudies['stockmate-ecommerce'] || curatedCaseStudies['stockmate-logistics'] || Object.values(curatedCaseStudies).find(c => /stockmate/i.test(c.title || ''));
+curatedCaseStudies['ij-art-bank'] = generateCaseStudy({
+  id: 'ij-art-bank',
+  slug: 'ij-art-bank',
+  title: 'IJ Art Bank',
+  category: 'Product Design',
+  type: 'Web Application',
+  role: 'Product Designer',
+  year: '2025',
+  image: '/images/projects/fine-art-investment-curation-platform/cover.webp',
+  description: 'Fine art investment curation platform, gallery discovery, and collector acquisition experience.',
+  figmaLink: 'https://www.figma.com/proto/XMlLSoMBMLj6LAOVFSg3Uc/Ij-art-bank?page-id=0%3A1&node-id=1-1227',
+  technology: ['Figma', 'Art Investment', 'Design System']
+});
+curatedCaseStudies['medvita'] = generateCaseStudy({
+  id: 'medvita',
+  slug: 'medvita',
+  title: 'Medvita',
+  category: 'SaaS',
+  type: 'Healthcare SaaS Platform',
+  role: 'Product Designer',
+  year: '2025',
+  image: '/images/projects/health-management-platform/cover.webp',
+  description: 'Digital healthcare management platform connecting patients, clinics, and appointment workflows.',
+  figmaLink: 'https://www.figma.com/proto/6BjvkeNfO9Lgf6g2JtwkJX/Medvita.ro-new-design?node-id=1310-279289',
+  technology: ['Figma', 'Healthcare UX', 'React', 'Next.js']
+});
+curatedCaseStudies['morrow-ai'] = generateCaseStudy({
+  id: 'morrow-ai',
+  slug: 'morrow-ai',
+  title: 'Morrow AI',
+  category: 'Product Design',
+  type: 'AI Workspace',
+  role: 'Lead Product Designer',
+  year: '2025',
+  image: '/images/projects/morrow-ai/hero.webp',
+  description: 'Calm, voice-first personal AI workspace for planning, chat, and structured task execution.',
+  figmaLink: 'https://www.figma.com/proto/mSgzQYmcLa7olgDsa9LZlS/Morrow-AI?node-id=1004-9663',
+  technology: ['Figma', 'AI UX', 'Voice UI']
+});
+curatedCaseStudies['7sens'] = generateCaseStudy({
+  id: '7sens',
+  slug: '7sens',
+  title: '7Sens',
+  category: 'Product Design',
+  type: 'Web Application',
+  role: 'Product Designer',
+  year: '2025',
+  image: '/images/projects/luxury-sensory-creative-experience/cover.webp',
+  description: 'Luxury sensory dating and lifestyle web experience with curated editorial storytelling.',
+  figmaLink: 'https://www.figma.com/proto/MG4Jcq3XBHcBOQ6eOSO0LL/7sens-website?node-id=1-2',
+  technology: ['Figma', 'Next.js', 'Editorial UI']
+});
 
 /**
  * Intelligent fallback generator that creates a complete, professional,

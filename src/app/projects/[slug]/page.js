@@ -1,26 +1,16 @@
-'use client';
-
 import React from 'react';
-import { useParams } from 'next/navigation';
-import {
-  MvHeader,
-  MvCase,
-  MvCta,
-  MvFooter,
-  MvPageTrans,
-} from '@/components/voss';
+import MenoaCaseStudyView from '@/components/menoa/MenoaCaseStudyView';
+import { findCaseStudy } from '@/data/caseStudies';
+import { findProjectBySlug } from '@/data/portfolioCatalog';
 
-export default function ProjectCaseStudyPage() {
-  const params = useParams();
+export async function generateMetadata({ params }) {
   const slug = params?.slug ? String(params.slug) : '';
+  const catalogProject = findProjectBySlug(slug);
+  const study = findCaseStudy(catalogProject?.slug || slug);
+  return { title: study?.title || catalogProject?.title || 'Project Showcase' };
+}
 
-  return (
-    <main style={{ minHeight: '100vh', background: '#141210', color: '#F1ECE4' }}>
-      <MvPageTrans />
-      <MvHeader links="Home:/, Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
-      <MvCase slug={slug} />
-      <MvCta />
-      <MvFooter pages="Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
-    </main>
-  );
+export default function LegacyProjectSlugPage({ params }) {
+  const slug = params?.slug ? String(params.slug) : '';
+  return <MenoaCaseStudyView slug={slug} />;
 }

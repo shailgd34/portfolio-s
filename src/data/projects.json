@@ -1,5 +1,65 @@
 [
   {
+    "id": "warm-building-framer",
+    "name": "Warm Building — Framer Showcase",
+    "title": "Warm Building — Framer Showcase",
+    "category": "Framer",
+    "type": "Framer Website",
+    "technology": [
+      "Framer",
+      "Interactive Web",
+      "Motion"
+    ],
+    "link": "https://warm-building-430749.framer.app/",
+    "figmaLink": null,
+    "liveLink": "https://warm-building-430749.framer.app/",
+    "image": "/images/projects/warm-building-framer/cover.webp",
+    "isFeatured": false,
+    "role": "Product & Web Designer",
+    "description": "Interactive Framer web experience and modern portfolio showcase.",
+    "slug": "warm-building-framer"
+  },
+  {
+    "id": "katyayani-partner-app",
+    "name": "Katyayani Partner App",
+    "title": "Katyayani Partner App",
+    "category": "Mobile Application",
+    "type": "Mobile App UI/UX",
+    "technology": [
+      "Figma",
+      "Mobile UI",
+      "Checkout Flow"
+    ],
+    "link": "https://www.figma.com/proto/HLdnR4yv2CjayhooQwhIkf/Katyayani-Partner-App---Refined-Checkout-Flow?page-id=0%3A1&node-id=24-8468&p=f&viewport=-529%2C-4101%2C0.12&t=AlOTK5ZlGZKHA5oa-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=24%3A8468",
+    "figmaLink": "https://www.figma.com/proto/HLdnR4yv2CjayhooQwhIkf/Katyayani-Partner-App---Refined-Checkout-Flow?page-id=0%3A1&node-id=24-8468&p=f&viewport=-529%2C-4101%2C0.12&t=AlOTK5ZlGZKHA5oa-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=24%3A8468",
+    "liveLink": "",
+    "image": "/images/projects/katyayani-partner-app/cover.webp",
+    "isFeatured": false,
+    "role": "Product Designer",
+    "description": "Partner ordering and refined checkout mobile app flow for Katyayani.",
+    "slug": "katyayani-partner-app"
+  },
+  {
+    "id": "curaa-blend-lab",
+    "name": "Cüraa — Blend Beyond Ordinary",
+    "title": "Cüraa — Blend Beyond Ordinary",
+    "category": "Product Design",
+    "type": "Figma Web Prototype",
+    "technology": [
+      "Figma",
+      "E-Commerce",
+      "Product UI"
+    ],
+    "link": "https://www.figma.com/proto/SpoZv5CjcmdH23SmrZcJuW/C%C3%BCraa-%E2%80%94-Blend-Beyond-Ordinary-%7C-BlendLabPro-V1?node-id=11-2&p=f&viewport=371%2C168%2C0.04&t=KXlMmItBkZ6UdG9n-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=11%3A2&show-proto-sidebar=1&page-id=0%3A1",
+    "figmaLink": "https://www.figma.com/proto/SpoZv5CjcmdH23SmrZcJuW/C%C3%BCraa-%E2%80%94-Blend-Beyond-Ordinary-%7C-BlendLabPro-V1?node-id=11-2&p=f&viewport=371%2C168%2C0.04&t=KXlMmItBkZ6UdG9n-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=11%3A2&show-proto-sidebar=1&page-id=0%3A1",
+    "liveLink": "",
+    "image": "/images/projects/curaa-blend-lab/cover.webp",
+    "isFeatured": false,
+    "role": "Product Designer",
+    "description": "Brand and e-commerce storefront for Cüraa BlendLabPro.",
+    "slug": "curaa-blend-lab"
+  },
+  {
     "id": "morrow-ai",
     "slug": "morrow-ai",
     "name": "Morrow AI",
@@ -735,8 +795,9 @@
     "technology": [
       "Figma",
       "React Native",
-      "Mobile UI",
-      "React"
+      "React",
+      "Next.js",
+      "Admin Panel"
     ],
     "link": "https://nzlapp.com/",
     "figmaLink": "https://www.figma.com/proto/7wxy5C8SK7jKEP95yMdk4o/NZL-Reverse-Bidding-App?node-id=1-6484",
@@ -745,7 +806,7 @@
     "isFeatured": true,
     "featureTag": "top",
     "role": "UX/UI Designer & Mobile Developer",
-    "description": "Dynamic reverse-bidding marketplace app with real-time auction engine.",
+    "description": "Dynamic reverse-bidding marketplace app with real-time auction engine and React-built Admin Panel (nzlapp.com).",
     "slug": "reverse-bidding-services-marketplace"
   },
   {
@@ -756,17 +817,19 @@
     "type": "Mobile App UI/UX",
     "technology": [
       "Figma",
+      "React",
+      "Next.js",
       "Mobile UI",
-      "Social App"
+      "Admin Panel"
     ],
-    "link": "#",
+    "link": "https://outksa.com/",
     "figmaLink": "",
-    "liveLink": null,
+    "liveLink": "https://outksa.com/",
     "image": "/portfolio/Out App/mainone.png",
     "isFeatured": false,
     "featureTag": "top",
     "role": "UX/UI Designer",
-    "description": "Local events finder and nightlife social planning mobile app.",
+    "description": "Nightlife venue discovery mobile app and React-powered admin operations dashboard (outksa.com).",
     "slug": "nightlife-venue-discovery-mobile-app"
   },
   {
@@ -857,12 +920,12 @@
     "id": "semrossi",
     "name": "Semrossi",
     "title": "Semrossi",
-    "category": "E-Commerce & Luxury",
-    "type": "Web & Mobile Design",
+    "category": "WordPress",
+    "type": "WordPress Website",
     "technology": [
-      "Figma",
-      "E-Commerce",
-      "Brand Identity"
+      "WordPress",
+      "WooCommerce",
+      "Elementor"
     ],
     "link": "#",
     "figmaLink": null,
@@ -1095,8 +1158,8 @@
       "Art Investment",
       "Financial UI"
     ],
-    "link": "https://www.figma.com/proto/XMlLSoMBMLj6LAOVFSg3Uc/Ij-art-bank?node-id=1-1227&t=RWYqWiWsutWx3HAn-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1227",
-    "figmaLink": "https://www.figma.com/proto/XMlLSoMBMLj6LAOVFSg3Uc/Ij-art-bank?node-id=1-1227&t=RWYqWiWsutWx3HAn-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A1227",
+    "link": "https://www.figma.com/proto/XMlLSoMBMLj6LAOVFSg3Uc/Ij-art-bank?page-id=0%3A1&node-id=1-1227&p=f&viewport=104%2C-22%2C0.02&t=yXGJWyKbTzWZ6ZvD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A1227",
+    "figmaLink": "https://www.figma.com/proto/XMlLSoMBMLj6LAOVFSg3Uc/Ij-art-bank?page-id=0%3A1&node-id=1-1227&p=f&viewport=104%2C-22%2C0.02&t=yXGJWyKbTzWZ6ZvD-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A1227",
     "liveLink": null,
     "image": "/ijart.png",
     "isFeatured": true,

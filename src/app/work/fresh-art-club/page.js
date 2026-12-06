@@ -1,22 +1,11 @@
-'use client';
-
 import React from 'react';
-import {
-  MvHeader,
-  MvCase,
-  MvCta,
-  MvFooter,
-  MvPageTrans,
-} from '@/components/voss';
+import MenoaCaseStudyView from '@/components/menoa/MenoaCaseStudyView';
 
-export default function FreshArtClubWorkPage() {
-  return (
-    <main style={{ minHeight: '100vh', background: '#141210', color: '#F1ECE4' }}>
-      <MvPageTrans />
-      <MvHeader links="Home:/, Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
-      <MvCase slug="fresh-art-club" />
-      <MvCta />
-      <MvFooter pages="Case Studies:/work, Graphics:/graphics, About:/about, Resume:/resume, Contact:/contact" />
-    </main>
-  );
+export const metadata = {
+  title: 'Fresh Art Club — Case Study',
+  description: 'Curated art marketplace and subscription platform product design.',
+};
+
+export default function FreshArtClubPage() {
+  return <MenoaCaseStudyView slug="fresh-art-club" />;
 }
