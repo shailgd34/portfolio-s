@@ -10,22 +10,25 @@ import { logosData } from '@/data/logosData';
 const EXTRA_LOGOS = [
   { id: 'ext-alsaj', title: 'Alsaj', category: 'Brand Identity', image: '/logo/Alsaj.png', colSpan: 4 },
   { id: 'ext-cardoc', title: 'Car Doc', category: 'Brand Identity', image: '/logo/Car doc.png', colSpan: 4 },
+  { id: 'ext-caters', title: 'Caters', category: 'Hospitality Brand', image: '/logo/Caters logo.png', colSpan: 4 },
   { id: 'ext-esotek', title: 'Esotek', category: 'Brand Identity', image: '/logo/Esotek logo.png', colSpan: 4 },
   { id: 'ext-estatenest', title: 'Estate Nest Media', category: 'Brand Identity', image: '/logo/Estate nest media.png', colSpan: 4 },
+  { id: 'ext-frame-1199', title: 'Brand Mark — Studio', category: 'Brand Identity', image: '/logo/Frame 1000001199.png', colSpan: 4 },
   { id: 'ext-fuqiao', title: 'Fuqiao Art', category: 'Brand Identity', image: '/logo/fuqiao logo.png', colSpan: 4 },
-  { id: 'ext-ij', title: 'IJ Art Bank', category: 'Brand Identity', image: '/logo/ij logo.png', colSpan: 4 },
   { id: 'ext-ipixit', title: 'iPixit', category: 'Brand Identity', image: '/logo/ipixit logo.png', colSpan: 4 },
   { id: 'ext-kzm', title: 'KZM Consulting', category: 'Brand Identity', image: '/logo/kzm branding.png', colSpan: 4 },
-  { id: 'ext-lani', title: 'Lani', category: 'Brand Identity', image: '/logo/lanilogo.jpeg', colSpan: 4 },
   { id: 'ext-matis', title: 'Matis', category: 'Brand Identity', image: '/logo/Matis logo.png', colSpan: 4 },
   { id: 'ext-oenodpay', title: 'OenodPay', category: 'Fintech Brand', image: '/logo/oenodpay 1.png', colSpan: 4 },
+  { id: 'ext-pyro', title: 'Pryo', category: 'Brand Identity', image: '/logo/pyro logo_white  jpg.png', colSpan: 4 },
   { id: 'ext-ryker', title: 'Ryker Capital', category: 'Fintech Brand', image: '/logo/Ryker Captital.png', colSpan: 4 },
-  { id: 'ext-santos', title: 'Santos & Pinto', category: 'Brand Identity', image: '/logo/santos version 01.png', colSpan: 4 },
+  { id: 'ext-santos-1', title: 'Santos & Pinto', category: 'Brand Identity', image: '/logo/santos version 01.png', colSpan: 4 },
+  { id: 'ext-santos-2', title: 'Santos & Pinto — Alt', category: 'Brand Identity', image: '/logo/santos version 02.png', colSpan: 4 },
   { id: 'ext-scds', title: 'SCDS', category: 'Brand Identity', image: '/logo/scds logo.jpg', colSpan: 4 },
-  { id: 'ext-shuffle-wide', title: 'Shuffle — Brand Banner', category: 'Brand Identity', image: '/logo/shuffle logo-01.png', colSpan: 8 },
+  { id: 'ext-shuffle', title: 'Shuffle', category: 'Brand Identity', image: '/logo/shuffle.png', colSpan: 4 },
   { id: 'ext-slosh', title: 'Slosh AI', category: 'AI Brand', image: '/logo/Slosh ai logo.png', colSpan: 4 },
   { id: 'ext-speakeasy', title: 'Speak Easy', category: 'Brand Identity', image: '/logo/Speak easy 2.png', colSpan: 4 },
-  { id: 'ext-tupper', title: 'Tupper Eat', category: 'Food & Packaging', image: '/logo/main tupper eat.png', colSpan: 4 },
+  { id: 'ext-tupper-main', title: 'Tupper Eat', category: 'Food & Packaging', image: '/logo/main tupper eat.png', colSpan: 4 },
+  { id: 'ext-tupper-1', title: 'Tupper Eat — Mark', category: 'Food & Packaging', image: '/logo/tupper eat 1.png', colSpan: 4 },
   { id: 'ext-worldmenu', title: 'World Menu', category: 'Hospitality Brand', image: '/logo/world menu logo.png', colSpan: 4 },
 ];
 
@@ -38,26 +41,7 @@ export default function MenoaGraphicsGallery() {
     const seen = new Set();
     const items = [];
 
-    // 1. Add KZM & Esotek Brand Guidelines (wide 12-col spreads) + Posters
-    for (const l of logosData) {
-      if (!l.image || seen.has(l.image)) continue;
-      // Skip known missing legacy paths
-      if (l.image.includes('Logo-05 1') || l.image.includes('log v5') || l.image.includes('log v7') || l.image.includes('logo v4') || l.image.includes('logo-02') || l.image.includes('logo-03') || l.image.includes('4d270e') || l.image.includes('siza sand') || l.image.includes('shout scout') || l.image.includes('designerverse') || l.image.includes('gmkc') || l.image.includes('harmonity') || l.image.includes('hireute') || l.image.includes('pyro logo.png') || l.image.includes('ryker logo.png') || l.image.includes('kzm logo.png') || l.image.includes('speak easy logo.png') || l.image.includes('slosh logo.png') || l.image.includes('final logo.png') || l.image.includes('oenodpay logo-01')) {
-        continue;
-      }
-      seen.add(l.image);
-      items.push({
-        id: l.id,
-        kind: 'logo',
-        title: l.title,
-        category: l.category || 'Brand Identity',
-        year: l.year || '2025',
-        image: l.image,
-        desc: l.desc || '',
-        colSpan: (l.id === 'logo-kzm-branding' || l.id === 'logo-esotek-branding') ? 6 : (l.span === 'wide' ? 8 : 4),
-      });
-    }
-
+    // 1. Posters & Banners from postersData
     for (const p of postersData) {
       if (!p.image || seen.has(p.image)) continue;
       seen.add(p.image);
@@ -89,7 +73,7 @@ export default function MenoaGraphicsGallery() {
     const shivIdx = items.findIndex((i) => i.id === 'poster-shivmeera-pack-back');
     if (shivIdx !== -1) {
       const [shiv] = items.splice(shivIdx, 1);
-      shiv.colSpan = 12;
+      shiv.colSpan = 8;
       items.push(shiv);
     }
 
@@ -136,6 +120,53 @@ export default function MenoaGraphicsGallery() {
     { id: 'banners', label: 'Banners & Posters' },
   ];
 
+  const bannerItems = useMemo(
+    () => visibleItems.filter((i) => i.kind === 'banner'),
+    [visibleItems]
+  );
+  const logoItems = useMemo(
+    () => visibleItems.filter((i) => i.kind === 'logo'),
+    [visibleItems]
+  );
+
+  const renderCard = (item, idx) => (
+    <motion.article
+      key={item.id}
+      className={`mn-bento-card mn-bento-span-${item.colSpan || 4}`}
+      initial={{ opacity: 0, y: 16 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.06 }}
+      transition={{ duration: 0.4, delay: Math.min((idx % 3) * 0.05, 0.15) }}
+    >
+      <button
+        type="button"
+        className="mn-bento-trigger"
+        onClick={() => setLightboxIdx(visibleItems.indexOf(item))}
+        aria-label={`View ${item.title}`}
+      >
+        <div className="mn-bento-media">
+          <img
+            src={item.image}
+            alt={item.title}
+            className="mn-bento-img"
+            loading={idx < 6 ? 'eager' : 'lazy'}
+            onError={() => {
+              setFailedIds((prev) => {
+                const next = new Set(prev);
+                next.add(item.id);
+                return next;
+              });
+            }}
+          />
+        </div>
+        <div className="mn-ed-caption">
+          <h2 className="mn-ed-title">{item.title}</h2>
+          <span className="mn-ed-cat">{item.category}</span>
+        </div>
+      </button>
+    </motion.article>
+  );
+
   return (
     <div className="mn-bento-exhibition">
       <div className="mn-filter-row" role="tablist" aria-label="Filter graphics categories">
@@ -156,45 +187,27 @@ export default function MenoaGraphicsGallery() {
         ))}
       </div>
 
-      <div className="mn-bento-grid">
-        {visibleItems.map((item, idx) => (
-          <motion.article
-            key={item.id}
-            className={`mn-bento-card mn-bento-span-${item.colSpan || 4}`}
-            initial={{ opacity: 0, y: 16 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, amount: 0.06 }}
-            transition={{ duration: 0.4, delay: Math.min((idx % 3) * 0.05, 0.15) }}
-          >
-            <button
-              type="button"
-              className="mn-bento-trigger"
-              onClick={() => setLightboxIdx(idx)}
-              aria-label={`View ${item.title}`}
-            >
-              <div className="mn-bento-media">
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="mn-bento-img"
-                  loading={idx < 6 ? 'eager' : 'lazy'}
-                  onError={() => {
-                    setFailedIds((prev) => {
-                      const next = new Set(prev);
-                      next.add(item.id);
-                      return next;
-                    });
-                  }}
-                />
-              </div>
-              <div className="mn-ed-caption">
-                <h2 className="mn-ed-title">{item.title}</h2>
-                <span className="mn-ed-cat">{item.category}</span>
-              </div>
-            </button>
-          </motion.article>
-        ))}
-      </div>
+      {(filter === 'all' || filter === 'banners') && bannerItems.length > 0 && (
+        <section className="mn-gfx-section" aria-label="Banners and posters" style={{ marginTop: 28 }}>
+          <div className="mn-gfx-head" style={{ marginBottom: 18 }}>
+            <h2 className="mn-h2-sub">Banners &amp; Posters</h2>
+          </div>
+          <div className="mn-bento-grid mn-bento-grid--3">
+            {bannerItems.map((item, idx) => renderCard(item, idx))}
+          </div>
+        </section>
+      )}
+
+      {(filter === 'all' || filter === 'logos') && logoItems.length > 0 && (
+        <section className="mn-gfx-section" aria-label="Logos and brand marks" style={{ marginTop: 56 }}>
+          <div className="mn-gfx-head" style={{ marginBottom: 18 }}>
+            <h2 className="mn-h2-sub">Logos &amp; Brand Marks</h2>
+          </div>
+          <div className="mn-bento-grid mn-bento-grid--2">
+            {logoItems.map((item, idx) => renderCard(item, idx))}
+          </div>
+        </section>
+      )}
 
       {activeItem && (
         <div

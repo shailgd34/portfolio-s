@@ -2466,6 +2466,28 @@ h2,
   align-items: start;
 }
 
+.mn-bento-grid--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.mn-bento-grid--2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mn-bento-grid--3 .mn-bento-card,
+.mn-bento-grid--2 .mn-bento-card {
+  grid-column: span 1;
+}
+
+.mn-bento-grid--3 .mn-bento-span-8 {
+  grid-column: span 2;
+}
+
+.mn-bento-grid--3 .mn-bento-span-12,
+.mn-bento-grid--2 .mn-bento-span-12 {
+  grid-column: 1 / -1;
+}
+
 .mn-bento-span-12 { grid-column: span 12; }
 .mn-bento-span-8 { grid-column: span 8; }
 .mn-bento-span-6 { grid-column: span 6; }
@@ -2490,9 +2512,10 @@ h2,
 
 .mn-bento-media {
   width: 100%;
-  border-radius: 4px;
+  border-radius: 10px;
   overflow: hidden;
-  background: transparent;
+  background: #F4F3EF;
+  padding: 20px;
 }
 
 .mn-bento-img {
