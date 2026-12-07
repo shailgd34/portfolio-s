@@ -203,17 +203,29 @@ export default function MvGraphicsIndex(props = {}) {
       text-transform: uppercase;
     }
 
-    /* ── POSTER GRID ── */
+    /* ── POSTER BENTO GRID (8fr / 4fr) ── */
     .mvg-poster-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      grid-template-columns: repeat(12, minmax(0, 1fr));
       gap: 26px;
       margin-bottom: 80px;
     }
-    @media (max-width: 640px) {
+    .mvg-poster-card {
+      grid-column: span 4;
+    }
+    .mvg-poster-card:nth-child(4n+1),
+    .mvg-poster-card:nth-child(4n+4) {
+      grid-column: span 8;
+    }
+    @media (max-width: 768px) {
       .mvg-poster-grid {
         grid-template-columns: 1fr;
         gap: 20px;
+      }
+      .mvg-poster-card,
+      .mvg-poster-card:nth-child(4n+1),
+      .mvg-poster-card:nth-child(4n+4) {
+        grid-column: span 1;
       }
     }
 
@@ -342,14 +354,24 @@ export default function MvGraphicsIndex(props = {}) {
     /* ── VINTAGE CAMERA & VIDEOGRAPHY FILM REEL LOGO GRID ── */
     .mvg-logo-reel-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      grid-template-columns: repeat(12, minmax(0, 1fr));
       gap: 22px;
       margin-bottom: 80px;
     }
-    @media (max-width: 640px) {
+    .mvg-reel-cell {
+      grid-column: span 4;
+    }
+    .mvg-reel-cell.is-wide {
+      grid-column: span 8;
+    }
+    @media (max-width: 768px) {
       .mvg-logo-reel-grid {
-        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-        gap: 14px;
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+      .mvg-reel-cell,
+      .mvg-reel-cell.is-wide {
+        grid-column: span 1;
       }
     }
 
@@ -860,7 +882,7 @@ export default function MvGraphicsIndex(props = {}) {
               {logosData.map((logo, idx) => (
                 <article
                   key={logo.id}
-                  className="mvg-reel-cell"
+                  className={logo.span === 'wide' ? 'mvg-reel-cell is-wide' : 'mvg-reel-cell'}
                   onClick={() => {
                     setSelectedLogo(logo);
                     setSelectedLogoIdx(idx);
