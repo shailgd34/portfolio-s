@@ -115,6 +115,7 @@ export const FEATURED_HOME_IDS = [
   'nzl-app',
   'seductive-seeker',
   'Useful finance management Saas Platform',
+  '7sens ',
 ];
 
 const SHORT_PROBLEM_DESC = {

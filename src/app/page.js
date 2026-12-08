@@ -14,12 +14,13 @@ import {
   MenoaCtaFaqSection,
 } from '@/components/menoa/MenoaHomeSections';
 import { HeroEntrance } from '@/components/portfolio/Motion';
+import { TextReveal, MagneticButton } from '@/components/portfolio/MotionPrimitives';
 import { PROFILE } from '@/data/portfolioContent';
 import { featuredHomeProjects } from '@/data/portfolioCatalog';
 
 export default function HomePage() {
   // Show Menoa's exact 2x2 Featured Grid (Top 4 strongest case studies)
-  const topFour = featuredHomeProjects.slice(0, 6);
+  const topFour = featuredHomeProjects.slice(0, 7);
 
   return (
     <>
@@ -35,9 +36,9 @@ export default function HomePage() {
                 <MenoaAvailabilityPill />
 
                 <h1 className="mn-h1" style={{ maxWidth: 920 }}>
-                  Making complex products
+                  <TextReveal delay={0.05} duration={0.8}>Making complex products</TextReveal>
                   <br />
-                  simpler for people.
+                  <TextReveal delay={0.18} duration={0.8}>simpler for people.</TextReveal>
                 </h1>
 
                 <p className="mn-hero-sub">
@@ -47,12 +48,14 @@ export default function HomePage() {
                 </p>
 
                 <div className="mn-cta-row">
-                  <MenoaButton
-                    href="/work"
-                    label="Explore my work"
-                    variant="primary"
-                    icon={<ArrowUpRight size={15} strokeWidth={2} />}
-                  />
+                  <MagneticButton>
+                    <MenoaButton
+                      href="/work"
+                      label="Explore my work"
+                      variant="primary"
+                      icon={<ArrowUpRight size={15} strokeWidth={2} />}
+                    />
+                  </MagneticButton>
                   <MenoaButton
                     href="/resume"
                     label="View resume"
@@ -81,14 +84,22 @@ export default function HomePage() {
               </h2>
             </div>
 
-            <div className="mn-projects-grid">
+            <div className="mn-projects-grid mn-home-editorial-grid">
               {topFour.map((project, idx) => (
-                <MenoaProjectCard
+                <div
                   key={project.id}
-                  project={project}
-                  index={idx}
-                  priority={idx < 2}
-                />
+                  className={
+                    project.slug === 'cognitive-performance-saas-platform'
+                      ? 'mn-home-featured-lead'
+                      : undefined
+                  }
+                >
+                  <MenoaProjectCard
+                    project={project}
+                    index={idx}
+                    priority={idx < 2}
+                  />
+                </div>
               ))}
             </div>
 

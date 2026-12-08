@@ -79,7 +79,8 @@ export default function MenoaHeader({ editorial = false }) {
             </div>
 
             <MenoaButton
-              href="/contact"
+              href="https://wa.me/919516372235"
+              external
               label="Let's chat"
               variant="secondary"
               icon={<MenoaChatIcon size={20} />}

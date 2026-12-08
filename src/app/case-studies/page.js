@@ -4,6 +4,7 @@ import { ArrowUpRight } from 'lucide-react';
 import MenoaHeader from '@/components/menoa/MenoaHeader';
 import MenoaFooter from '@/components/menoa/MenoaFooter';
 import MenoaButton from '@/components/menoa/MenoaButton';
+import MenoaCaseStudiesShowcase from '@/components/menoa/MenoaCaseStudiesShowcase';
 import { MenoaCtaFaqSection } from '@/components/menoa/MenoaHomeSections';
 import { HeroEntrance } from '@/components/portfolio/Motion';
 import { CASE_STUDIES } from '@/data/caseStudies';
@@ -37,6 +38,8 @@ export default function CaseStudiesPage() {
     return {
       ...cs,
       coverImage: project?.coverImage || cs.heroImage,
+      desktopPreview: project?.desktopPreview || null,
+      mobilePreview: project?.mobilePreview || null,
     };
   }).filter(Boolean);
 
@@ -46,7 +49,7 @@ export default function CaseStudiesPage() {
       <main className="mn-main">
         <div className="mn-container">
           <HeroEntrance>
-            <div className="mn-page-hero">
+            <div className="mn-page-hero mn-cs-compact-hero">
               <span className="mn-eyebrow">Case studies</span>
               <h1 className="mn-h1" style={{ maxWidth: 740 }}>
                 Deep dives into real product problems.
@@ -57,61 +60,8 @@ export default function CaseStudiesPage() {
             </div>
           </HeroEntrance>
 
-          <section className="mn-cs-list-wrap" aria-label="Full product design case studies">
-            {studies.map((cs, idx) => (
-              <article key={cs.slug} className="mn-cs-list-card">
-                <Link
-                  href={`/work/${cs.slug}`}
-                  className="mn-cs-list-media"
-                  data-project-card="true"
-                  aria-label={`Read ${cs.title} case study`}
-                >
-                  <img
-                    src={cs.coverImage}
-                    alt={`${cs.title} — ${cs.projectType}`}
-                    loading={idx < 2 ? 'eager' : 'lazy'}
-                  />
-                </Link>
-
-                <div className="mn-cs-list-info">
-                  <div className="mn-cs-list-meta">
-                    <span className="mn-eyebrow">{cs.category}</span>
-                    <span className="mn-cs-list-role">{cs.role}</span>
-                  </div>
-
-                  <h2 className="mn-cs-list-title">
-                    <Link href={`/work/${cs.slug}`}>{cs.title}</Link>
-                  </h2>
-
-                  <p className="mn-body-p">{cs.subtitle}</p>
-
-                  {Array.isArray(cs.responsibilities) && cs.responsibilities.length > 0 && (
-                    <ul className="mn-cs-list-tags" aria-label="Key contributions">
-                      {cs.responsibilities.slice(0, 4).map((item) => (
-                        <li key={item}>{item}</li>
-                      ))}
-                    </ul>
-                  )}
-
-                  <div className="mn-cs-list-actions">
-                    <MenoaButton
-                      href={`/work/${cs.slug}`}
-                      label="Read case study"
-                      variant="primary"
-                    />
-                    {cs.externalLinks?.live && (
-                      <MenoaButton
-                        href={cs.externalLinks.live}
-                        label="Live site"
-                        variant="secondary"
-                        external
-                        icon={<ArrowUpRight size={15} />}
-                      />
-                    )}
-                  </div>
-                </div>
-              </article>
-            ))}
+          <section style={{ paddingBottom: 96, maxWidth: 1200, margin: '0 auto' }}>
+            <MenoaCaseStudiesShowcase studies={studies} />
           </section>
 
           <section className="mn-cs-archive-banner">

@@ -19,7 +19,6 @@ const CATEGORIES = [
 
 export default function WorkArchivePage() {
   const [activeCategory, setActiveCategory] = useState('All');
-  const [visibleCount, setVisibleCount] = useState(12);
 
   const WORK_TOP_SLUGS = [
     'katyayani-partner-app',
@@ -54,16 +53,13 @@ export default function WorkArchivePage() {
     return allItems.filter((item) => item.category === activeCategory);
   }, [activeCategory, allItems]);
 
-  const visibleItems = filtered.slice(0, visibleCount);
-  const hasMore = visibleCount < filtered.length;
-
   return (
     <>
       <MenoaHeader />
       <main className="mn-main">
         <div className="mn-container">
           <HeroEntrance>
-            <div className="mn-page-hero">
+            <div className="mn-page-hero mn-cs-compact-hero">
               <span className="mn-eyebrow">Projects</span>
               <h1 className="mn-h1" style={{ maxWidth: 680 }}>
                 Projects I&apos;ve worked on
@@ -80,7 +76,6 @@ export default function WorkArchivePage() {
                 aria-selected={activeCategory === cat}
                 onClick={() => {
                   setActiveCategory(cat);
-                  setVisibleCount(8);
                 }}
                 className={`mn-filter-pill ${activeCategory === cat ? 'is-active' : ''}`}
               >
@@ -91,7 +86,7 @@ export default function WorkArchivePage() {
 
           <section style={{ paddingBottom: 96 }}>
             <div className="mn-projects-grid">
-              {visibleItems.map((project, idx) => (
+              {filtered.map((project, idx) => (
                 <MenoaProjectCard
                   key={project.id}
                   project={project}
@@ -100,18 +95,6 @@ export default function WorkArchivePage() {
                 />
               ))}
             </div>
-
-            {hasMore && (
-              <div className="mn-center-cta">
-                <button
-                  type="button"
-                  onClick={() => setVisibleCount((prev) => prev + 12)}
-                  className="mn-load-more"
-                >
-                  Load More
-                </button>
-              </div>
-            )}
           </section>
         </div>
       </main>
